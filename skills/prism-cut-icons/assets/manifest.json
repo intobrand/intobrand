@@ -1,0 +1,364 @@
+{
+  "name": "prism-cut-icons",
+  "display_name": "Prism Cut Icons",
+  "version": "1.0.0",
+  "canvas": "48x48",
+  "icon_count": 50,
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "keyline_grid": "assets/keyline-grid-48px.svg",
+  "icons": [
+    {
+      "index": 1,
+      "slug": "shield-verified",
+      "category": "security",
+      "file": "assets/icons/light/shield-verified.svg",
+      "dark_file": "assets/icons/dark/shield-verified.svg"
+    },
+    {
+      "index": 2,
+      "slug": "wallet-vault",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/wallet-vault.svg",
+      "dark_file": "assets/icons/dark/wallet-vault.svg"
+    },
+    {
+      "index": 3,
+      "slug": "fx-sync",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/fx-sync.svg",
+      "dark_file": "assets/icons/dark/fx-sync.svg"
+    },
+    {
+      "index": 4,
+      "slug": "analytics-pulse",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/analytics-pulse.svg",
+      "dark_file": "assets/icons/dark/analytics-pulse.svg"
+    },
+    {
+      "index": 5,
+      "slug": "smart-scan",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/smart-scan.svg",
+      "dark_file": "assets/icons/dark/smart-scan.svg"
+    },
+    {
+      "index": 6,
+      "slug": "global-rails",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/global-rails.svg",
+      "dark_file": "assets/icons/dark/global-rails.svg"
+    },
+    {
+      "index": 7,
+      "slug": "ledger-bookmark",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/ledger-bookmark.svg",
+      "dark_file": "assets/icons/dark/ledger-bookmark.svg"
+    },
+    {
+      "index": 8,
+      "slug": "instant-speed",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/instant-speed.svg",
+      "dark_file": "assets/icons/dark/instant-speed.svg"
+    },
+    {
+      "index": 9,
+      "slug": "bank-institution",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/bank-institution.svg",
+      "dark_file": "assets/icons/dark/bank-institution.svg"
+    },
+    {
+      "index": 10,
+      "slug": "lock-vault",
+      "category": "security",
+      "file": "assets/icons/light/lock-vault.svg",
+      "dark_file": "assets/icons/dark/lock-vault.svg"
+    },
+    {
+      "index": 11,
+      "slug": "card-payment",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/card-payment.svg",
+      "dark_file": "assets/icons/dark/card-payment.svg"
+    },
+    {
+      "index": 12,
+      "slug": "lightning-speed",
+      "category": "ai-automation",
+      "file": "assets/icons/light/lightning-speed.svg",
+      "dark_file": "assets/icons/dark/lightning-speed.svg"
+    },
+    {
+      "index": 13,
+      "slug": "users-team",
+      "category": "team-workspace",
+      "file": "assets/icons/light/users-team.svg",
+      "dark_file": "assets/icons/dark/users-team.svg"
+    },
+    {
+      "index": 14,
+      "slug": "api-endpoint",
+      "category": "ai-automation",
+      "file": "assets/icons/light/api-endpoint.svg",
+      "dark_file": "assets/icons/dark/api-endpoint.svg"
+    },
+    {
+      "index": 15,
+      "slug": "invoice-receipt",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/invoice-receipt.svg",
+      "dark_file": "assets/icons/dark/invoice-receipt.svg"
+    },
+    {
+      "index": 16,
+      "slug": "calendar-schedule",
+      "category": "team-workspace",
+      "file": "assets/icons/light/calendar-schedule.svg",
+      "dark_file": "assets/icons/dark/calendar-schedule.svg"
+    },
+    {
+      "index": 17,
+      "slug": "wire-transfer",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/wire-transfer.svg",
+      "dark_file": "assets/icons/dark/wire-transfer.svg"
+    },
+    {
+      "index": 18,
+      "slug": "treasury-yield",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/treasury-yield.svg",
+      "dark_file": "assets/icons/dark/treasury-yield.svg"
+    },
+    {
+      "index": 19,
+      "slug": "expense-split",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/expense-split.svg",
+      "dark_file": "assets/icons/dark/expense-split.svg"
+    },
+    {
+      "index": 20,
+      "slug": "payroll-batch",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/payroll-batch.svg",
+      "dark_file": "assets/icons/dark/payroll-batch.svg"
+    },
+    {
+      "index": 21,
+      "slug": "escrow-lock",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/escrow-lock.svg",
+      "dark_file": "assets/icons/dark/escrow-lock.svg"
+    },
+    {
+      "index": 22,
+      "slug": "recurring-billing",
+      "category": "treasury-finance",
+      "file": "assets/icons/light/recurring-billing.svg",
+      "dark_file": "assets/icons/dark/recurring-billing.svg"
+    },
+    {
+      "index": 23,
+      "slug": "spark-ai",
+      "category": "ai-automation",
+      "file": "assets/icons/light/spark-ai.svg",
+      "dark_file": "assets/icons/dark/spark-ai.svg"
+    },
+    {
+      "index": 24,
+      "slug": "workflow-nodes",
+      "category": "ai-automation",
+      "file": "assets/icons/light/workflow-nodes.svg",
+      "dark_file": "assets/icons/dark/workflow-nodes.svg"
+    },
+    {
+      "index": 25,
+      "slug": "model-router",
+      "category": "ai-automation",
+      "file": "assets/icons/light/model-router.svg",
+      "dark_file": "assets/icons/dark/model-router.svg"
+    },
+    {
+      "index": 26,
+      "slug": "auto-trigger",
+      "category": "ai-automation",
+      "file": "assets/icons/light/auto-trigger.svg",
+      "dark_file": "assets/icons/dark/auto-trigger.svg"
+    },
+    {
+      "index": 27,
+      "slug": "guardrail-safety",
+      "category": "ai-automation",
+      "file": "assets/icons/light/guardrail-safety.svg",
+      "dark_file": "assets/icons/dark/guardrail-safety.svg"
+    },
+    {
+      "index": 28,
+      "slug": "context-memory",
+      "category": "ai-automation",
+      "file": "assets/icons/light/context-memory.svg",
+      "dark_file": "assets/icons/dark/context-memory.svg"
+    },
+    {
+      "index": 29,
+      "slug": "sandbox-eval",
+      "category": "ai-automation",
+      "file": "assets/icons/light/sandbox-eval.svg",
+      "dark_file": "assets/icons/dark/sandbox-eval.svg"
+    },
+    {
+      "index": 30,
+      "slug": "knowledge-rag",
+      "category": "ai-automation",
+      "file": "assets/icons/light/knowledge-rag.svg",
+      "dark_file": "assets/icons/dark/knowledge-rag.svg"
+    },
+    {
+      "index": 31,
+      "slug": "pie-allocation",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/pie-allocation.svg",
+      "dark_file": "assets/icons/dark/pie-allocation.svg"
+    },
+    {
+      "index": 32,
+      "slug": "trend-forecast",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/trend-forecast.svg",
+      "dark_file": "assets/icons/dark/trend-forecast.svg"
+    },
+    {
+      "index": 33,
+      "slug": "target-precision",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/target-precision.svg",
+      "dark_file": "assets/icons/dark/target-precision.svg"
+    },
+    {
+      "index": 34,
+      "slug": "radar-monitor",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/radar-monitor.svg",
+      "dark_file": "assets/icons/dark/radar-monitor.svg"
+    },
+    {
+      "index": 35,
+      "slug": "pulse-live",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/pulse-live.svg",
+      "dark_file": "assets/icons/dark/pulse-live.svg"
+    },
+    {
+      "index": 36,
+      "slug": "key-access",
+      "category": "security",
+      "file": "assets/icons/light/key-access.svg",
+      "dark_file": "assets/icons/dark/key-access.svg"
+    },
+    {
+      "index": 37,
+      "slug": "fingerprint-id",
+      "category": "security",
+      "file": "assets/icons/light/fingerprint-id.svg",
+      "dark_file": "assets/icons/dark/fingerprint-id.svg"
+    },
+    {
+      "index": 38,
+      "slug": "eye-privacy",
+      "category": "security",
+      "file": "assets/icons/light/eye-privacy.svg",
+      "dark_file": "assets/icons/dark/eye-privacy.svg"
+    },
+    {
+      "index": 39,
+      "slug": "audit-check",
+      "category": "security",
+      "file": "assets/icons/light/audit-check.svg",
+      "dark_file": "assets/icons/dark/audit-check.svg"
+    },
+    {
+      "index": 40,
+      "slug": "seal-trust",
+      "category": "security",
+      "file": "assets/icons/light/seal-trust.svg",
+      "dark_file": "assets/icons/dark/seal-trust.svg"
+    },
+    {
+      "index": 41,
+      "slug": "kyc-verify",
+      "category": "security",
+      "file": "assets/icons/light/kyc-verify.svg",
+      "dark_file": "assets/icons/dark/kyc-verify.svg"
+    },
+    {
+      "index": 42,
+      "slug": "role-permissions",
+      "category": "security",
+      "file": "assets/icons/light/role-permissions.svg",
+      "dark_file": "assets/icons/dark/role-permissions.svg"
+    },
+    {
+      "index": 43,
+      "slug": "inbox-unified",
+      "category": "team-workspace",
+      "file": "assets/icons/light/inbox-unified.svg",
+      "dark_file": "assets/icons/dark/inbox-unified.svg"
+    },
+    {
+      "index": 44,
+      "slug": "bell-alert",
+      "category": "team-workspace",
+      "file": "assets/icons/light/bell-alert.svg",
+      "dark_file": "assets/icons/dark/bell-alert.svg"
+    },
+    {
+      "index": 45,
+      "slug": "folder-archive",
+      "category": "team-workspace",
+      "file": "assets/icons/light/folder-archive.svg",
+      "dark_file": "assets/icons/dark/folder-archive.svg"
+    },
+    {
+      "index": 46,
+      "slug": "search-discovery",
+      "category": "team-workspace",
+      "file": "assets/icons/light/search-discovery.svg",
+      "dark_file": "assets/icons/dark/search-discovery.svg"
+    },
+    {
+      "index": 47,
+      "slug": "sliders-control",
+      "category": "team-workspace",
+      "file": "assets/icons/light/sliders-control.svg",
+      "dark_file": "assets/icons/dark/sliders-control.svg"
+    },
+    {
+      "index": 48,
+      "slug": "layers-stack",
+      "category": "team-workspace",
+      "file": "assets/icons/light/layers-stack.svg",
+      "dark_file": "assets/icons/dark/layers-stack.svg"
+    },
+    {
+      "index": 49,
+      "slug": "cloud-deploy",
+      "category": "team-workspace",
+      "file": "assets/icons/light/cloud-deploy.svg",
+      "dark_file": "assets/icons/dark/cloud-deploy.svg"
+    },
+    {
+      "index": 50,
+      "slug": "webhook-event",
+      "category": "team-workspace",
+      "file": "assets/icons/light/webhook-event.svg",
+      "dark_file": "assets/icons/dark/webhook-event.svg"
+    }
+  ]
+}

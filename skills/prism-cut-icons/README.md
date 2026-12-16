@@ -4,10 +4,10 @@ A distinctive, production-ready SVG icon system combining sharp `3.6px` architec
 
 ## Package Structure
 
-- **`assets/icons/light/` & `assets/icons/dark/`** — **50 handcrafted, audited SVG icons** in paired light and dark surface editions (100 pure-vector SVGs total, ready for Figma, web, and product UI).
-- **`assets/manifest.json`** — Machine-readable catalog of all 50 icons, categories, and file paths.
+- **`assets/icons/light/` & `assets/icons/dark/`** — **100 handcrafted, audited SVG icons** in paired light and dark surface editions (200 pure-vector SVGs total, ready for Figma, web, and product UI).
+- **`assets/manifest.json`** — Machine-readable catalog of all 100 icons, categories, and file paths.
 - **`assets/keyline-grid-48px.svg`** — Physical 48×48 optical 4-prototype keyline grid master (`○ Ø36 / □ 34×34 / ▯ 30×36 / ▭ 36×28` + `40×40` safe area + `Ø18` inner core circle) ready to drop into Figma or any vector tool.
-- **`SKILL.md`** — Complete geometric, color, and craft specification so your AI design agent can generate icon #51, #52, and beyond in the exact same style.
+- **`SKILL.md`** — Complete geometric, color, and craft specification so your AI design agent can generate icon #101, #102, and beyond in the exact same style.
 - **`spec.json`** — Machine-readable style tokens (48×48 canvas, 4px safe inset, 3.6px stroke rules, and dual-polarity emerald wash stops).
 - **`examples/light/` & `examples/dark/`** — 8 core anchor SVGs demonstrating the foundational motifs on warm light paper (`#F4F1E8`) and deep pine dark (`#0B1F16`) surfaces.
 - **`scripts/icon_audit.py`** — Zero-dependency Python 3 validator to audit every newly created SVG for vector purity and safe-area compliance.

@@ -1,9 +1,9 @@
 {
   "name": "prism-cut-icons",
   "display_name": "Prism Cut Icons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "canvas": "48x48",
-  "icon_count": 50,
+  "icon_count": 100,
   "themes": [
     "light",
     "dark"
@@ -359,6 +359,356 @@
       "category": "team-workspace",
       "file": "assets/icons/light/webhook-event.svg",
       "dark_file": "assets/icons/dark/webhook-event.svg"
+    },
+    {
+      "index": 51,
+      "slug": "agent-bot",
+      "category": "ai-automation",
+      "file": "assets/icons/light/agent-bot.svg",
+      "dark_file": "assets/icons/dark/agent-bot.svg"
+    },
+    {
+      "index": 52,
+      "slug": "agent-swarm",
+      "category": "ai-automation",
+      "file": "assets/icons/light/agent-swarm.svg",
+      "dark_file": "assets/icons/dark/agent-swarm.svg"
+    },
+    {
+      "index": 53,
+      "slug": "vector-db",
+      "category": "ai-automation",
+      "file": "assets/icons/light/vector-db.svg",
+      "dark_file": "assets/icons/dark/vector-db.svg"
+    },
+    {
+      "index": 54,
+      "slug": "mcp-plug",
+      "category": "ai-automation",
+      "file": "assets/icons/light/mcp-plug.svg",
+      "dark_file": "assets/icons/dark/mcp-plug.svg"
+    },
+    {
+      "index": 55,
+      "slug": "skill-cube",
+      "category": "ai-automation",
+      "file": "assets/icons/light/skill-cube.svg",
+      "dark_file": "assets/icons/dark/skill-cube.svg"
+    },
+    {
+      "index": 56,
+      "slug": "tool-wrench",
+      "category": "ai-automation",
+      "file": "assets/icons/light/tool-wrench.svg",
+      "dark_file": "assets/icons/dark/tool-wrench.svg"
+    },
+    {
+      "index": 57,
+      "slug": "subagent-fork",
+      "category": "ai-automation",
+      "file": "assets/icons/light/subagent-fork.svg",
+      "dark_file": "assets/icons/dark/subagent-fork.svg"
+    },
+    {
+      "index": 58,
+      "slug": "agent-handoff",
+      "category": "ai-automation",
+      "file": "assets/icons/light/agent-handoff.svg",
+      "dark_file": "assets/icons/dark/agent-handoff.svg"
+    },
+    {
+      "index": 59,
+      "slug": "prompt-chat",
+      "category": "ai-automation",
+      "file": "assets/icons/light/prompt-chat.svg",
+      "dark_file": "assets/icons/dark/prompt-chat.svg"
+    },
+    {
+      "index": 60,
+      "slug": "reasoning-tree",
+      "category": "ai-automation",
+      "file": "assets/icons/light/reasoning-tree.svg",
+      "dark_file": "assets/icons/dark/reasoning-tree.svg"
+    },
+    {
+      "index": 61,
+      "slug": "vector-embed",
+      "category": "ai-automation",
+      "file": "assets/icons/light/vector-embed.svg",
+      "dark_file": "assets/icons/dark/vector-embed.svg"
+    },
+    {
+      "index": 62,
+      "slug": "token-stream",
+      "category": "ai-automation",
+      "file": "assets/icons/light/token-stream.svg",
+      "dark_file": "assets/icons/dark/token-stream.svg"
+    },
+    {
+      "index": 63,
+      "slug": "system-rules",
+      "category": "ai-automation",
+      "file": "assets/icons/light/system-rules.svg",
+      "dark_file": "assets/icons/dark/system-rules.svg"
+    },
+    {
+      "index": 64,
+      "slug": "memory-graph",
+      "category": "ai-automation",
+      "file": "assets/icons/light/memory-graph.svg",
+      "dark_file": "assets/icons/dark/memory-graph.svg"
+    },
+    {
+      "index": 65,
+      "slug": "code-synth",
+      "category": "ai-automation",
+      "file": "assets/icons/light/code-synth.svg",
+      "dark_file": "assets/icons/dark/code-synth.svg"
+    },
+    {
+      "index": 66,
+      "slug": "web-browse",
+      "category": "ai-automation",
+      "file": "assets/icons/light/web-browse.svg",
+      "dark_file": "assets/icons/dark/web-browse.svg"
+    },
+    {
+      "index": 67,
+      "slug": "voice-wave",
+      "category": "ai-automation",
+      "file": "assets/icons/light/voice-wave.svg",
+      "dark_file": "assets/icons/dark/voice-wave.svg"
+    },
+    {
+      "index": 68,
+      "slug": "vision-frame",
+      "category": "ai-automation",
+      "file": "assets/icons/light/vision-frame.svg",
+      "dark_file": "assets/icons/dark/vision-frame.svg"
+    },
+    {
+      "index": 69,
+      "slug": "video-gen",
+      "category": "ai-automation",
+      "file": "assets/icons/light/video-gen.svg",
+      "dark_file": "assets/icons/dark/video-gen.svg"
+    },
+    {
+      "index": 70,
+      "slug": "doc-extract",
+      "category": "ai-automation",
+      "file": "assets/icons/light/doc-extract.svg",
+      "dark_file": "assets/icons/dark/doc-extract.svg"
+    },
+    {
+      "index": 71,
+      "slug": "model-tune",
+      "category": "ai-automation",
+      "file": "assets/icons/light/model-tune.svg",
+      "dark_file": "assets/icons/dark/model-tune.svg"
+    },
+    {
+      "index": 72,
+      "slug": "prompt-library",
+      "category": "ai-automation",
+      "file": "assets/icons/light/prompt-library.svg",
+      "dark_file": "assets/icons/dark/prompt-library.svg"
+    },
+    {
+      "index": 73,
+      "slug": "benchmark-score",
+      "category": "ai-automation",
+      "file": "assets/icons/light/benchmark-score.svg",
+      "dark_file": "assets/icons/dark/benchmark-score.svg"
+    },
+    {
+      "index": 74,
+      "slug": "auto-heal",
+      "category": "ai-automation",
+      "file": "assets/icons/light/auto-heal.svg",
+      "dark_file": "assets/icons/dark/auto-heal.svg"
+    },
+    {
+      "index": 75,
+      "slug": "terminal-cli",
+      "category": "team-workspace",
+      "file": "assets/icons/light/terminal-cli.svg",
+      "dark_file": "assets/icons/dark/terminal-cli.svg"
+    },
+    {
+      "index": 76,
+      "slug": "git-branch",
+      "category": "team-workspace",
+      "file": "assets/icons/light/git-branch.svg",
+      "dark_file": "assets/icons/dark/git-branch.svg"
+    },
+    {
+      "index": 77,
+      "slug": "code-diff",
+      "category": "team-workspace",
+      "file": "assets/icons/light/code-diff.svg",
+      "dark_file": "assets/icons/dark/code-diff.svg"
+    },
+    {
+      "index": 78,
+      "slug": "workspace-grid",
+      "category": "team-workspace",
+      "file": "assets/icons/light/workspace-grid.svg",
+      "dark_file": "assets/icons/dark/workspace-grid.svg"
+    },
+    {
+      "index": 79,
+      "slug": "command-palette",
+      "category": "team-workspace",
+      "file": "assets/icons/light/command-palette.svg",
+      "dark_file": "assets/icons/dark/command-palette.svg"
+    },
+    {
+      "index": 80,
+      "slug": "cron-schedule",
+      "category": "team-workspace",
+      "file": "assets/icons/light/cron-schedule.svg",
+      "dark_file": "assets/icons/dark/cron-schedule.svg"
+    },
+    {
+      "index": 81,
+      "slug": "background-job",
+      "category": "team-workspace",
+      "file": "assets/icons/light/background-job.svg",
+      "dark_file": "assets/icons/dark/background-job.svg"
+    },
+    {
+      "index": 82,
+      "slug": "plugin-puzzle",
+      "category": "team-workspace",
+      "file": "assets/icons/light/plugin-puzzle.svg",
+      "dark_file": "assets/icons/dark/plugin-puzzle.svg"
+    },
+    {
+      "index": 83,
+      "slug": "markdown-doc",
+      "category": "team-workspace",
+      "file": "assets/icons/light/markdown-doc.svg",
+      "dark_file": "assets/icons/dark/markdown-doc.svg"
+    },
+    {
+      "index": 84,
+      "slug": "canvas-board",
+      "category": "team-workspace",
+      "file": "assets/icons/light/canvas-board.svg",
+      "dark_file": "assets/icons/dark/canvas-board.svg"
+    },
+    {
+      "index": 85,
+      "slug": "clipboard-copy",
+      "category": "team-workspace",
+      "file": "assets/icons/light/clipboard-copy.svg",
+      "dark_file": "assets/icons/dark/clipboard-copy.svg"
+    },
+    {
+      "index": 86,
+      "slug": "version-history",
+      "category": "team-workspace",
+      "file": "assets/icons/light/version-history.svg",
+      "dark_file": "assets/icons/dark/version-history.svg"
+    },
+    {
+      "index": 87,
+      "slug": "tag-label",
+      "category": "team-workspace",
+      "file": "assets/icons/light/tag-label.svg",
+      "dark_file": "assets/icons/dark/tag-label.svg"
+    },
+    {
+      "index": 88,
+      "slug": "bookmark-pin",
+      "category": "team-workspace",
+      "file": "assets/icons/light/bookmark-pin.svg",
+      "dark_file": "assets/icons/dark/bookmark-pin.svg"
+    },
+    {
+      "index": 89,
+      "slug": "export-package",
+      "category": "team-workspace",
+      "file": "assets/icons/light/export-package.svg",
+      "dark_file": "assets/icons/dark/export-package.svg"
+    },
+    {
+      "index": 90,
+      "slug": "kanban-board",
+      "category": "team-workspace",
+      "file": "assets/icons/light/kanban-board.svg",
+      "dark_file": "assets/icons/dark/kanban-board.svg"
+    },
+    {
+      "index": 91,
+      "slug": "checklist-tasks",
+      "category": "team-workspace",
+      "file": "assets/icons/light/checklist-tasks.svg",
+      "dark_file": "assets/icons/dark/checklist-tasks.svg"
+    },
+    {
+      "index": 92,
+      "slug": "comment-thread",
+      "category": "team-workspace",
+      "file": "assets/icons/light/comment-thread.svg",
+      "dark_file": "assets/icons/dark/comment-thread.svg"
+    },
+    {
+      "index": 93,
+      "slug": "mention-at",
+      "category": "team-workspace",
+      "file": "assets/icons/light/mention-at.svg",
+      "dark_file": "assets/icons/dark/mention-at.svg"
+    },
+    {
+      "index": 94,
+      "slug": "share-link",
+      "category": "team-workspace",
+      "file": "assets/icons/light/share-link.svg",
+      "dark_file": "assets/icons/dark/share-link.svg"
+    },
+    {
+      "index": 95,
+      "slug": "approval-gate",
+      "category": "team-workspace",
+      "file": "assets/icons/light/approval-gate.svg",
+      "dark_file": "assets/icons/dark/approval-gate.svg"
+    },
+    {
+      "index": 96,
+      "slug": "focus-mode",
+      "category": "team-workspace",
+      "file": "assets/icons/light/focus-mode.svg",
+      "dark_file": "assets/icons/dark/focus-mode.svg"
+    },
+    {
+      "index": 97,
+      "slug": "secret-env",
+      "category": "security",
+      "file": "assets/icons/light/secret-env.svg",
+      "dark_file": "assets/icons/dark/secret-env.svg"
+    },
+    {
+      "index": 98,
+      "slug": "sandbox-isolation",
+      "category": "security",
+      "file": "assets/icons/light/sandbox-isolation.svg",
+      "dark_file": "assets/icons/dark/sandbox-isolation.svg"
+    },
+    {
+      "index": 99,
+      "slug": "token-usage",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/token-usage.svg",
+      "dark_file": "assets/icons/dark/token-usage.svg"
+    },
+    {
+      "index": 100,
+      "slug": "trace-span",
+      "category": "analytics-speed",
+      "file": "assets/icons/light/trace-span.svg",
+      "dark_file": "assets/icons/dark/trace-span.svg"
     }
   ]
 }

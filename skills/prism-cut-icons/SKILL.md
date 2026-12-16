@@ -2,7 +2,7 @@
 name: prism-cut-icons
 description: Author and extend custom SVG icons in the Prism Cut Icons visual system. Use whenever creating brand, product, or marketing icons that require crisp architectural 3.6px geometric frames paired with translucent emerald ink-wash planes across both light and dark surfaces.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   style_id: "prism-cut-icons"
   canvas: "48x48"
   audit_mode: "expressive"
@@ -76,9 +76,9 @@ Always author paired **Light** (`light/<slug>.svg`) and **Dark** (`dark/<slug>.s
 7. Keep every icon lean (`2–7` primitives recommended; hard ceiling `200`), and always pass `python3 scripts/icon_audit.py <dir> --mode expressive --safe-inset 4 --strict` plus magnified `10x` corner inspection before delivery.
 8. When importing SVGs into Figma via Plugin API and scaling to 32px or 24px, always use proportional `node.rescale(targetSize / 48)` (never `resize()`) so the `3.6px` stroke scales accurately to `2.4px` / `1.8px`.
 
-## 4. Bundled 50-Icon Library & Anchor Examples
+## 4. Bundled 100-Icon Library & Anchor Examples
 
-Before authoring a new icon, check [`assets/manifest.json`](assets/manifest.json) to see if the concept is already included in the bundled 50-icon library (`assets/icons/light/` and `assets/icons/dark/`).
+Before authoring a new icon, check [`assets/manifest.json`](assets/manifest.json) to see if the concept is already included in the bundled 100-icon library (`assets/icons/light/` and `assets/icons/dark/`).
 
 Inspect at least 3 anchor SVGs in `examples/light/` and `examples/dark/` before authoring any new icon:
 - `examples/light/shield-verified.svg` (half-plane split + zero-gap stroke masking)

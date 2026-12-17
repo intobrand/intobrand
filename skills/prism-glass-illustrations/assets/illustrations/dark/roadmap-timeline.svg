@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
-  <g id="roadmap-timeline-dark">
+  <g id="roadmap-timeline-a-dark">
     <g id="layer-ambient-glow-1">
-      <ellipse cx="121" cy="116" rx="68" ry="60" fill="url(#pg-rmt-d-g0)" />
+      <ellipse cx="120" cy="127" rx="62" ry="53" fill="url(#pg-rmt26a-d-core)" />
     </g>
     <g id="layer-ambient-glow-2">
-      <ellipse cx="173" cy="76" rx="47" ry="44" fill="url(#pg-rmt-d-g1)" />
+      <ellipse cx="138.703" cy="69.692" rx="31" ry="29" fill="url(#pg-rmt26a-d-destination-halo)" />
     </g>
     <g id="layer-artwork">
       <path d="M 38.6 104 L 43.4 104" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.65" />
@@ -12,9 +12,9 @@
       <path d="M 199.6 111 L 204.4 111" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.65" />
       <path d="M 202 108.6 L 202 113.4" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.65" />
       <path d="M 184 168.5 C 184 169.07 183.965 169.64 183.894 170.21 M 183.452 172.377 C 183.292 172.942 183.097 173.505 182.866 174.065 M 181.819 176.187 C 181.501 176.738 181.149 177.284 180.763 177.826 M 179.128 179.866 C 178.658 180.393 178.155 180.913 177.62 181.426 M 175.426 183.35 C 174.811 183.844 174.166 184.329 173.492 184.806 M 170.775 186.58 C 170.027 187.033 169.251 187.475 168.448 187.907 M 165.255 189.501 C 164.386 189.904 163.492 190.296 162.575 190.675 M 158.961 192.063 C 157.986 192.41 156.99 192.744 155.973 193.064 M 152 194.221 C 150.936 194.506 149.854 194.777 148.756 195.033 M 144.492 195.939 C 143.356 196.157 142.208 196.36 141.047 196.548 M 136.564 197.188 C 135.377 197.336 134.182 197.467 132.978 197.583 M 128.354 197.946 C 127.135 198.02 125.913 198.078 124.687 198.12 M 120 198.2 C 118.771 198.2 117.543 198.184 116.316 198.151 M 111.646 197.946 C 110.428 197.871 109.215 197.781 108.008 197.674 M 103.436 197.188 C 102.249 197.04 101.071 196.877 99.904 196.698 M 95.508 195.939 C 94.373 195.721 93.252 195.488 92.145 195.239 M 88 194.221 C 86.936 193.936 85.89 193.637 84.863 193.323 M 81.039 192.063 C 80.064 191.715 79.111 191.355 78.181 190.983 M 74.745 189.501 C 73.876 189.098 73.033 188.683 72.215 188.257 M 69.225 186.58 C 68.477 186.128 67.758 185.666 67.067 185.194 M 64.574 183.35 C 63.96 182.856 63.376 182.354 62.824 181.845 M 60.872 179.866 C 60.401 179.339 59.964 178.806 59.56 178.267 M 58.181 176.187 C 57.863 175.636 57.579 175.081 57.33 174.523 M 56.548 172.377 C 56.387 171.811 56.262 171.244 56.172 170.675 M 56 168.5 C 56 167.93 56.035 167.36 56.106 166.79 M 56.548 164.623 C 56.708 164.058 56.903 163.495 57.134 162.935 M 58.181 160.813 C 58.499 160.262 58.851 159.716 59.237 159.174 M 60.872 157.134 C 61.342 156.607 61.845 156.087 62.38 155.574 M 64.574 153.65 C 65.189 153.156 65.834 152.671 66.508 152.194 M 69.225 150.42 C 69.973 149.967 70.749 149.525 71.552 149.093 M 74.745 147.499 C 75.614 147.096 76.508 146.704 77.425 146.325 M 81.039 144.937 C 82.014 144.59 83.01 144.256 84.027 143.936 M 88 142.779 C 89.064 142.494 90.146 142.223 91.244 141.967 M 95.508 141.061 C 96.644 140.843 97.792 140.64 98.953 140.452 M 103.436 139.812 C 104.623 139.664 105.818 139.533 107.022 139.417 M 111.646 139.054 C 112.865 138.98 114.087 138.922 115.313 138.88 M 120 138.8 C 121.229 138.8 122.457 138.816 123.684 138.849 M 128.354 139.054 C 129.572 139.129 130.785 139.219 131.992 139.326 M 136.564 139.812 C 137.751 139.96 138.929 140.123 140.096 140.302 M 144.492 141.061 C 145.627 141.279 146.748 141.512 147.855 141.761 M 152 142.779 C 153.064 143.064 154.11 143.363 155.137 143.677 M 158.961 144.937 C 159.936 145.285 160.889 145.645 161.819 146.017 M 165.255 147.499 C 166.124 147.902 166.967 148.317 167.785 148.743 M 170.775 150.42 C 171.523 150.872 172.242 151.334 172.933 151.806 M 175.426 153.65 C 176.04 154.144 176.624 154.646 177.176 155.155 M 179.128 157.134 C 179.599 157.661 180.036 158.194 180.44 158.733 M 181.819 160.813 C 182.137 161.364 182.421 161.919 182.67 162.477 M 183.452 164.623 C 183.613 165.189 183.738 165.756 183.828 166.325" stroke-width="0.45" stroke="#9AD4B8" stroke-opacity="0.14" />
-      <path d="M 71 164 V 171.5 C 71 183.926 92.938 194 120 194 C 147.062 194 169 183.926 169 171.5 V 164 C 169 176.426 147.062 186.5 120 186.5 C 92.938 186.5 71 176.426 71 164 Z" fill="url(#pg-rmt-d-g2)" stroke-width="0.52" stroke="#3D7858" stroke-opacity="0.48" />
-      <path d="M 169 164 C 169 176.426 147.062 186.5 120 186.5 C 92.938 186.5 71 176.426 71 164 C 71 151.574 92.938 141.5 120 141.5 C 147.062 141.5 169 151.574 169 164 Z" fill="url(#pg-rmt-d-g3)" stroke-width="0.7" stroke="#8ED8B5" stroke-opacity="0.46" />
-      <path d="M 109.812 186.008 C 76.545 182.761 60.423 165.321 78.446 152.077" stroke-width="0.68" stroke-linecap="round" stroke="url(#pg-rmt-d-g4)" />
+      <path d="M 71 164 V 171.5 C 71 183.926 92.938 194 120 194 C 147.062 194 169 183.926 169 171.5 V 164 C 169 176.426 147.062 186.5 120 186.5 C 92.938 186.5 71 176.426 71 164 Z" fill="url(#pg-rmt26a-d-g2)" stroke-width="0.52" stroke="#3D7858" stroke-opacity="0.48" />
+      <path d="M 169 164 C 169 176.426 147.062 186.5 120 186.5 C 92.938 186.5 71 176.426 71 164 C 71 151.574 92.938 141.5 120 141.5 C 147.062 141.5 169 151.574 169 164 Z" fill="url(#pg-rmt26a-d-g3)" stroke-width="0.7" stroke="#8ED8B5" stroke-opacity="0.46" />
+      <path d="M 109.812 186.008 C 76.545 182.761 60.423 165.321 78.446 152.077" stroke-width="0.68" stroke-linecap="round" stroke="url(#pg-rmt26a-d-g4)" />
       <path d="M 159.2 164 L 166.06 164" stroke-width="0.62" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.62" />
       <path d="M 161.33 167.775 L 165.175 168.126" stroke-width="0.46" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.42" />
       <path d="M 158.932 171.405 L 162.554 172.094" stroke-width="0.46" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.42" />
@@ -47,189 +47,216 @@
       <path d="M 155.038 153.25 L 158.297 152.25" stroke-width="0.46" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.18" />
       <path d="M 158.932 156.595 L 162.554 155.906" stroke-width="0.46" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.18" />
       <path d="M 161.33 160.225 L 165.175 159.874" stroke-width="0.46" stroke-linecap="round" stroke="#8ED8B5" stroke-opacity="0.18" />
-      <path d="M 146.46 164 C 146.46 170.71 134.613 176.15 120 176.15 C 105.387 176.15 93.54 170.71 93.54 164 C 93.54 157.29 105.387 151.85 120 151.85 C 134.613 151.85 146.46 157.29 146.46 164 Z" fill="url(#pg-rmt-d-g5)" stroke-width="0.55" stroke="#42F2A8" stroke-opacity="0.42" />
-      <path d="M 123 164 C 123 164.801 121.657 165.45 120 165.45 C 118.343 165.45 117 164.801 117 164 C 117 163.199 118.343 162.55 120 162.55 C 121.657 162.55 123 163.199 123 164 Z" fill="#F5FFCF" fill-opacity="0.88" />
-      <g id="roadmap-timeline-dark-ascending-track">
-      <path d="M 54.789 148.824 C 56.061 150.501 64.245 150.545 77.032 147.864 C 89.818 145.182 107.048 139.76 123.859 132.045 C 140.669 124.331 156.852 114.373 167.84 103.899 C 178.827 93.425 184.483 82.519 183.211 73.176 L 183.211 76.976 C 184.483 86.319 178.827 97.225 167.84 107.699 C 156.852 118.173 140.669 128.131 123.859 135.845 C 107.048 143.56 89.818 148.982 77.032 151.664 C 64.245 154.345 56.061 154.301 54.789 152.624 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.94" stroke="#D8FAEA" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.72" />
-      <path d="M 54.789 148.824 C 56.061 150.501 64.245 150.545 77.032 147.864 C 89.818 145.182 107.048 139.76 123.859 132.045 C 140.669 124.331 156.852 114.373 167.84 103.899 C 178.827 93.425 184.483 82.519 183.211 73.176 L 175.611 74.93 C 176.695 83.458 171.67 93.364 161.957 102.936 C 152.243 112.508 137.96 121.674 123.139 128.929 C 108.319 136.184 93.143 141.486 81.897 144.42 C 70.651 147.353 63.473 147.93 62.389 147.07 Z" fill="url(#pg-rmt-d-g9)" fill-opacity="0.96" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 54.789 148.824 C 56.061 150.501 64.245 150.545 77.032 147.864 C 89.818 145.182 107.048 139.76 123.859 132.045 C 140.669 124.331 156.852 114.373 167.84 103.899 C 178.827 93.425 184.483 82.519 183.211 73.176" stroke="url(#pg-rmt-d-g16)" stroke-width="0.66" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.86" />
-      <path d="M 58.589 147.947 C 59.767 149.215 67.448 148.949 79.464 146.142 C 91.48 143.334 107.683 137.972 123.499 130.487 C 139.315 123.003 154.548 113.44 164.898 103.418 C 175.249 93.395 180.589 82.988 179.411 74.053" stroke="url(#pg-rmt-d-g28)" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
-      <path d="M 180.389 78.164 L 182.835 77.727" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 179.576 82.65 L 181.995 82.346" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 177.859 87.27 L 180.216 87.102" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 175.265 91.98 L 177.524 91.952" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 171.832 96.738 L 173.96 96.85" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 167.612 101.498 L 169.576 101.749" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 162.667 106.218 L 164.439 106.603" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 157.07 110.853 L 158.624 111.366" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 150.907 115.36 L 152.218 115.995" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 144.267 119.7 L 145.317 120.446" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 137.251 123.833 L 138.024 124.68" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 129.963 127.726 L 130.447 128.66" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 122.512 131.346 L 122.7 132.355" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 115.008 134.667 L 114.897 135.735" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 107.563 137.666 L 107.156 138.776" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 100.29 140.324 L 99.591 141.461" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 93.295 142.629 L 92.315 143.776" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 86.683 144.573 L 85.438 145.712" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 80.553 146.154 L 79.06 147.268" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 74.996 147.374 L 73.278 148.447" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 70.095 148.243 L 68.178 149.258" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 65.923 148.773 L 63.835 149.717" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 62.543 148.985 L 60.315 149.841" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
-      <path d="M 60.004 148.9 L 57.669 149.658" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 58.345 148.548 L 55.938 149.195" stroke="#D8FAEA" stroke-width="0.49" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.44" />
+      <path d="M 146.46 164 C 146.46 170.71 134.613 176.15 120 176.15 C 105.387 176.15 93.54 170.71 93.54 164 C 93.54 157.29 105.387 151.85 120 151.85 C 134.613 151.85 146.46 157.29 146.46 164 Z" fill="url(#pg-rmt26a-d-g5)" stroke-width="0.55" stroke="#42F2A8" stroke-opacity="0.42" />
+      <path d="M 123 164 C 123 164.801 121.657 165.45 120 165.45 C 118.343 165.45 117 164.801 117 164 C 117 163.199 118.343 162.55 120 162.55 C 121.657 162.55 123 163.199 123 164 Z" fill="#C6FAE5" fill-opacity=".78" />
+      <g id="rmt26a-deck-stanchions">
+        <path d="M 132.553 157.692 L 138.703 154.783 L 144.853 157.692 L 138.703 160.601 Z" fill="url(#pg-rmt26a-d-dock-3)" stroke="#388465" stroke-width="0.54" stroke-opacity="0.64" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 132.553 155.692 L 138.703 152.783 L 144.853 155.692 L 138.703 158.601 Z" fill="url(#pg-rmt26a-d-dock-3)" stroke="#9CE8C0" stroke-width="0.56" stroke-opacity="0.73" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 134.553 86.692 L 138.703 88.601 L 138.703 157.601 L 134.553 155.692 Z" fill="url(#pg-rmt26a-d-strut-east-3)" stroke="#9CE8C1" stroke-width="0.52" stroke-opacity="0.66" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 138.703 88.601 L 142.853 86.692 L 142.853 155.692 L 138.703 157.601 Z" fill="url(#pg-rmt26a-d-strut-west-3)" stroke="#7EDAB0" stroke-width="0.5" stroke-opacity="0.58" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 134.553 86.692 L 138.703 84.783 L 142.853 86.692 L 138.703 88.601 Z" fill="url(#pg-rmt26a-d-strut-east-3)" stroke="#D8FAEA" stroke-width="0.56" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 136.453 150.192 L 137.853 150.792" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 136.453 147.692 L 137.853 148.292" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 136.453 145.192 L 137.853 145.792" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 135.303 89.692 L 135.303 128.092" fill="none" stroke="#C2F3D8" stroke-width="0.48" stroke-opacity="0.48" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 76.75 170.036 L 82 167.541 L 87.25 170.036 L 82 172.531 Z" fill="url(#pg-rmt26a-d-dock-0)" stroke="#388465" stroke-width="0.54" stroke-opacity="0.64" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 76.75 168.036 L 82 165.541 L 87.25 168.036 L 82 170.531 Z" fill="url(#pg-rmt26a-d-dock-0)" stroke="#9CE8C0" stroke-width="0.56" stroke-opacity="0.73" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 78.75 153.036 L 82 154.531 L 82 169.531 L 78.75 168.036 Z" fill="url(#pg-rmt26a-d-strut-east-0)" stroke="#9CE8C1" stroke-width="0.52" stroke-opacity="0.66" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 82 154.531 L 85.25 153.036 L 85.25 168.036 L 82 169.531 Z" fill="url(#pg-rmt26a-d-strut-west-0)" stroke="#7EDAB0" stroke-width="0.5" stroke-opacity="0.58" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 78.75 153.036 L 82 151.541 L 85.25 153.036 L 82 154.531 Z" fill="url(#pg-rmt26a-d-strut-east-0)" stroke="#D8FAEA" stroke-width="0.56" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 79.5 156.036 L 79.5 162.036" fill="none" stroke="#C2F3D8" stroke-width="0.48" stroke-opacity="0.48" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 146.203 172.941 L 151.453 170.446 L 156.703 172.941 L 151.453 175.436 Z" fill="url(#pg-rmt26a-d-dock-2)" stroke="#388465" stroke-width="0.54" stroke-opacity="0.64" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 146.203 170.941 L 151.453 168.446 L 156.703 170.941 L 151.453 173.436 Z" fill="url(#pg-rmt26a-d-dock-2)" stroke="#9CE8C0" stroke-width="0.56" stroke-opacity="0.73" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 148.203 119.761 L 151.453 121.256 L 151.453 172.436 L 148.203 170.941 Z" fill="url(#pg-rmt26a-d-strut-east-2)" stroke="#9CE8C1" stroke-width="0.52" stroke-opacity="0.66" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 151.453 121.256 L 154.703 119.761 L 154.703 170.941 L 151.453 172.436 Z" fill="url(#pg-rmt26a-d-strut-west-2)" stroke="#7EDAB0" stroke-width="0.5" stroke-opacity="0.58" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 148.203 119.761 L 151.453 118.266 L 154.703 119.761 L 151.453 121.256 Z" fill="url(#pg-rmt26a-d-strut-east-2)" stroke="#D8FAEA" stroke-width="0.56" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 149.203 165.441 L 150.603 166.041" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 149.203 162.941 L 150.603 163.541" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 149.203 160.441 L 150.603 161.041" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 148.953 122.761 L 148.953 150.469" fill="none" stroke="#C2F3D8" stroke-width="0.48" stroke-opacity="0.48" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 111.152 183.979 L 116.402 181.484 L 121.652 183.979 L 116.402 186.474 Z" fill="url(#pg-rmt26a-d-dock-1)" stroke="#388465" stroke-width="0.54" stroke-opacity="0.64" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 111.152 181.979 L 116.402 179.484 L 121.652 181.979 L 116.402 184.474 Z" fill="url(#pg-rmt26a-d-dock-1)" stroke="#9CE8C0" stroke-width="0.56" stroke-opacity="0.73" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 113.152 148.619 L 116.402 150.114 L 116.402 183.474 L 113.152 181.979 Z" fill="url(#pg-rmt26a-d-strut-east-1)" stroke="#9CE8C1" stroke-width="0.52" stroke-opacity="0.66" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 116.402 150.114 L 119.652 148.619 L 119.652 181.979 L 116.402 183.474 Z" fill="url(#pg-rmt26a-d-strut-west-1)" stroke="#7EDAB0" stroke-width="0.5" stroke-opacity="0.58" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 113.152 148.619 L 116.402 147.124 L 119.652 148.619 L 116.402 150.114 Z" fill="url(#pg-rmt26a-d-strut-east-1)" stroke="#D8FAEA" stroke-width="0.56" stroke-opacity="0.72" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 114.152 176.479 L 115.552 177.079" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 114.152 173.979 L 115.552 174.579" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 114.152 171.479 L 115.552 172.079" fill="none" stroke="#ABF4D4" stroke-width="0.48" stroke-opacity="0.51" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 113.902 151.619 L 113.902 168.635" fill="none" stroke="#C2F3D8" stroke-width="0.48" stroke-opacity="0.48" stroke-linejoin="round" stroke-linecap="round" />
       </g>
-      <g id="roadmap-timeline-dark-milestone-4">
-      <path d="M 184.681 35.253 L 182.106 37.349 L 182.731 77.858 L 185.931 75.253 Z" fill="url(#pg-rmt-d-g11)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 182.106 37.349 L 176.956 37.349 L 176.331 77.858 L 182.731 77.858 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 176.956 37.349 L 174.381 35.253 L 173.131 75.253 L 176.331 77.858 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 184.681 35.253 L 182.106 37.349 L 176.956 37.349 L 174.381 35.253 L 176.956 33.157 L 182.106 33.157 Z" fill="url(#pg-rmt-d-g9)" fill-opacity="0.96" stroke="#D8FAEA" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78" />
-      <path d="M 174.381 35.253 L 176.956 37.349 L 182.106 37.349" stroke="#FFFFFF" stroke-width="0.59" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9" />
-      <path d="M 182.106 37.349 L 182.619 70.566" stroke="#FFFFFF" stroke-width="0.54" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.81" />
-      <path d="M 178.931 39.753 L 182.331 39.103" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 178.931 42.753 L 182.331 42.103" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 176.134 79.543 L 176.134 82.043" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 176.303 80.801 L 176.303 83.301" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 176.388 82.079 L 176.388 84.579" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 176.387 83.375 L 176.387 85.875" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <ellipse cx="179.531" cy="27.753" rx="19" ry="13.2" fill="url(#pg-rmt-d-g19)" />
-      <path d="M 171.482 26.188 C 172.095 23.034 174.493 20.529 177.617 19.779 C 180.741 19.029 184.015 20.173 185.993 22.704" stroke="url(#pg-rmt-d-g15)" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.68" />
-      <path d="M 168.439 25.597 C 169.284 21.251 172.588 17.798 176.893 16.765 C 181.198 15.731 185.71 17.307 188.436 20.796" stroke="url(#pg-rmt-d-g15)" stroke-width="0.69" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.68" />
-      <ellipse cx="179.531" cy="27.753" rx="8.3" ry="8.3" fill="url(#pg-rmt-d-g18)" fill-opacity="0.99" stroke="url(#pg-rmt-d-g15)" stroke-width="0.66" stroke-linejoin="round" stroke-linecap="round" />
-      <path d="M 173.267 33.198 C 171.406 31.057 170.767 28.115 171.573 25.395 C 172.379 22.676 174.517 20.556 177.243 19.774" stroke="#FFFFFF" stroke-width="0.62" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.91" />
-      <path d="M 176.531 27.903 L 178.731 30.053 L 182.931 25.623" stroke="#050907" stroke-width="1.04" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.93" />
-      <path d="M 176.731 22.453 C 176.731 23.724 177.01 24.003 178.281 24.003 C 177.01 24.003 176.731 24.282 176.731 25.553 C 176.731 24.282 176.452 24.003 175.181 24.003 C 176.452 24.003 176.731 23.724 176.731 22.453 Z" fill="#FFFFFF" fill-opacity="0.94" />
+      <g id="rmt26a-continuous-rail">
+        <path d="M 77.42 152.522 C 78.743 153.348 81.887 154.043 86.498 154.195 C 91.109 154.347 97.176 153.946 103.895 152.722 C 110.614 151.498 117.964 149.446 124.931 146.538 C 131.898 143.63 138.457 139.869 143.73 135.489 C 149.002 131.109 152.97 126.118 155.194 120.932 C 157.419 115.745 157.899 110.374 156.775 105.261 L 156.775 108.961 C 157.899 114.074 157.419 119.445 155.194 124.632 C 152.97 129.818 149.002 134.809 143.73 139.189 C 138.457 143.569 131.898 147.33 124.931 150.238 C 117.964 153.146 110.614 155.198 103.895 156.422 C 97.176 157.646 91.109 158.047 86.498 157.895 C 81.887 157.743 78.743 157.048 77.42 156.222 Z" fill="url(#pg-rmt26a-d-rail-wall)" stroke="#6CCCA2" stroke-width="0.53" stroke-opacity="0.62" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 147.375 105.261 C 147.079 104.098 146.7 102.952 146.248 101.83 C 145.795 100.708 145.268 99.608 144.678 98.536 C 144.088 97.464 143.434 96.42 142.728 95.406 C 142.022 94.393 141.265 93.411 140.468 92.463 C 139.671 91.515 138.834 90.601 137.972 89.722 C 137.11 88.843 136.222 88.001 135.322 87.194 L 135.322 90.894 C 136.222 91.701 137.11 92.543 137.972 93.422 C 138.834 94.301 139.671 95.215 140.468 96.163 C 141.265 97.111 142.022 98.093 142.728 99.106 C 143.434 100.12 144.088 101.164 144.678 102.236 C 145.268 103.308 145.795 104.408 146.248 105.53 C 146.7 106.652 147.079 107.798 147.375 108.961 Z" fill="url(#pg-rmt26a-d-rail-wall)" stroke="#6CCCA2" stroke-width="0.53" stroke-opacity="0.62" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 77.42 152.522 C 79.091 153.565 83.71 154.393 90.427 154.197 C 97.145 154.001 105.919 152.757 114.893 150.097 C 123.868 147.438 132.968 143.359 140.255 138.161 C 147.543 132.962 152.96 126.668 155.539 120.092 C 158.119 113.515 157.858 106.691 155.249 100.48 C 152.64 94.269 147.737 88.695 142.084 84.19 L 135.322 87.194 C 139.639 91.063 143.647 95.807 145.961 101.144 C 148.274 106.481 148.841 112.39 147.115 118.173 C 145.388 123.957 141.368 129.585 135.77 134.361 C 130.172 139.137 123.049 143.04 115.985 145.803 C 108.921 148.565 101.982 150.189 96.697 150.975 C 91.412 151.761 87.818 151.731 86.579 151.549 Z" fill="url(#pg-rmt26a-d-rail)" stroke="url(#pg-rmt26a-d-rail-rim)" stroke-width="0.64" stroke-opacity="0.86" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 77.42 152.522 L 86.579 151.549 L 86.579 155.249 L 77.42 156.222 Z" fill="url(#pg-rmt26a-d-rail-wall)" stroke="#9BF0C6" stroke-width="0.59" stroke-opacity="0.74" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 142.084 84.19 L 135.322 87.194 L 135.322 90.894 L 142.084 87.89 Z" fill="url(#pg-rmt26a-d-rail-wall)" stroke="#9BF0C6" stroke-width="0.59" stroke-opacity="0.74" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 81.22 152.118 C 82.712 152.804 86.905 153.301 93.029 152.86 C 99.152 152.419 107.164 151.018 115.346 148.316 C 123.528 145.613 131.808 141.607 138.394 136.584 C 144.981 131.561 149.819 125.544 152.044 119.296 C 154.269 113.048 153.882 106.604 151.395 100.756 C 148.909 94.907 144.377 89.677 139.278 85.436" fill="none" stroke="url(#pg-rmt26a-d-route-trace)" stroke-width="0.85" stroke-opacity="0.86" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 91.705 154.127 L 94.447 152.525 L 91.503 151.334" fill="none" stroke="#D6FCE4" stroke-width="0.6" stroke-opacity="0.78" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 141.35 135.356 L 142.506 132.399 L 139.459 133.291" fill="none" stroke="#D6FCE4" stroke-width="0.6" stroke-opacity="0.78" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 152.903 102.898 L 150.605 100.707 L 150.275 103.865" fill="none" stroke="#D6FCE4" stroke-width="0.6" stroke-opacity="0.78" stroke-linejoin="round" stroke-linecap="round" />
       </g>
-      <g id="roadmap-timeline-dark-milestone-3">
-      <path d="M 151.334 172.659 L 151.334 118.503" stroke="#8ED8B5" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.76" />
-      <ellipse cx="151.334" cy="172.659" rx="5" ry="2.26" fill="url(#pg-rmt-d-g20)" fill-opacity="0.85" stroke="#8ED8B5" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.63" />
-      <path d="M 156.484 86.503 L 153.909 88.599 L 154.534 117.108 L 157.734 114.503 Z" fill="url(#pg-rmt-d-g11)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 153.909 88.599 L 148.759 88.599 L 148.134 117.108 L 154.534 117.108 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 148.759 88.599 L 146.184 86.503 L 144.934 114.503 L 148.134 117.108 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 156.484 86.503 L 153.909 88.599 L 148.759 88.599 L 146.184 86.503 L 148.759 84.407 L 153.909 84.407 Z" fill="url(#pg-rmt-d-g9)" fill-opacity="0.96" stroke="#D8FAEA" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78" />
-      <path d="M 146.184 86.503 L 148.759 88.599 L 153.909 88.599" stroke="#FFFFFF" stroke-width="0.59" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9" />
-      <path d="M 153.909 88.599 L 154.421 111.977" stroke="#FFFFFF" stroke-width="0.54" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.81" />
-      <path d="M 150.734 91.003 L 154.134 90.353" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 150.734 94.003 L 154.134 93.353" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 151.424 117.855 L 151.424 120.355" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 149.582 119.2 L 149.582 121.7" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 147.695 120.531 L 147.695 123.031" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <ellipse cx="151.334" cy="84.103" rx="3.2" ry="3.2" fill="url(#pg-rmt-d-g25)" fill-opacity="0.92" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
-      <ellipse cx="151.334" cy="83.903" rx="0.94" ry="0.94" fill="#C8F338" fill-opacity="0.83" />
+      <g id="rmt26a-sequence-markers">
+        <ellipse cx="82" cy="151.386" rx="4.9" ry="2.254" fill="#143828" stroke="#B2F6D3" stroke-width="0.62" stroke-opacity="0.86" />
+        <ellipse cx="82" cy="150.136" rx="4.9" ry="2.254" fill="url(#pg-rmt26a-d-marker-0)" stroke="#C6F8DB" stroke-width="0.61" stroke-opacity="0.88" />
+        <path d="M 82 148.836 L 82 146.436" fill="none" stroke="#A8F0D2" stroke-width="0.65" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="82" cy="145.236" r="2.55" fill="url(#pg-rmt26a-d-marker-0)" stroke="#A8F0D2" stroke-width="0.58" stroke-opacity="0.89" />
+        <circle cx="81.3" cy="144.486" r="0.64" fill="#EAFFF4" stroke-opacity="0.92" />
+        <ellipse cx="116.402" cy="146.969" rx="5.15" ry="2.369" fill="#143828" stroke="#B2F6D3" stroke-width="0.62" stroke-opacity="0.86" />
+        <ellipse cx="116.402" cy="145.719" rx="5.15" ry="2.369" fill="url(#pg-rmt26a-d-marker-1)" stroke="#C6F8DB" stroke-width="0.61" stroke-opacity="0.88" />
+        <path d="M 116.402 144.419 L 116.402 142.019" fill="none" stroke="#A8F0D2" stroke-width="0.65" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="116.402" cy="140.819" r="2.55" fill="url(#pg-rmt26a-d-marker-1)" stroke="#A8F0D2" stroke-width="0.58" stroke-opacity="0.89" />
+        <circle cx="115.702" cy="140.069" r="0.64" fill="#EAFFF4" stroke-opacity="0.92" />
+        <ellipse cx="151.453" cy="118.111" rx="5.4" ry="2.484" fill="#143828" stroke="#B2F6D3" stroke-width="0.62" stroke-opacity="0.86" />
+        <ellipse cx="151.453" cy="116.861" rx="5.4" ry="2.484" fill="url(#pg-rmt26a-d-marker-2)" stroke="#C6F8DB" stroke-width="0.61" stroke-opacity="0.88" />
+        <path d="M 151.453 115.561 L 151.453 113.161" fill="none" stroke="#A8F0D2" stroke-width="0.65" stroke-opacity="0.79" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="151.453" cy="111.961" r="2.55" fill="url(#pg-rmt26a-d-marker-2)" stroke="#A8F0D2" stroke-width="0.58" stroke-opacity="0.89" />
+        <circle cx="150.753" cy="111.211" r="0.64" fill="#EAFFF4" stroke-opacity="0.92" />
       </g>
-      <g id="roadmap-timeline-dark-milestone-1">
-      <path d="M 65.187 137.524 L 62.612 139.62 L 63.237 151.129 L 66.437 148.524 Z" fill="url(#pg-rmt-d-g11)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 62.612 139.62 L 57.462 139.62 L 56.837 151.129 L 63.237 151.129 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 57.462 139.62 L 54.887 137.524 L 53.637 148.524 L 56.837 151.129 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 65.187 137.524 L 62.612 139.62 L 57.462 139.62 L 54.887 137.524 L 57.462 135.428 L 62.612 135.428 Z" fill="url(#pg-rmt-d-g9)" fill-opacity="0.96" stroke="#D8FAEA" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78" />
-      <path d="M 54.887 137.524 L 57.462 139.62 L 62.612 139.62" stroke="#FFFFFF" stroke-width="0.59" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9" />
-      <path d="M 62.612 139.62 L 63.124 149.057" stroke="#FFFFFF" stroke-width="0.54" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.81" />
-      <path d="M 63.117 153.099 L 63.117 155.599" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <ellipse cx="60.037" cy="135.124" rx="3.2" ry="3.2" fill="url(#pg-rmt-d-g25)" fill-opacity="0.92" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
-      <ellipse cx="60.037" cy="134.924" rx="0.94" ry="0.94" fill="#C8F338" fill-opacity="0.83" />
-      </g>
-      <g id="roadmap-timeline-dark-milestone-2">
-      <path d="M 90.802 181 L 90.802 147.095" stroke="#8ED8B5" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.76" />
-      <ellipse cx="90.802" cy="181" rx="5" ry="2.26" fill="url(#pg-rmt-d-g20)" fill-opacity="0.85" stroke="#8ED8B5" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.63" />
-      <path d="M 95.952 124.095 L 93.377 126.191 L 94.002 145.7 L 97.202 143.095 Z" fill="url(#pg-rmt-d-g11)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 93.377 126.191 L 88.227 126.191 L 87.602 145.7 L 94.002 145.7 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 88.227 126.191 L 85.652 124.095 L 84.402 143.095 L 87.602 145.7 Z" fill="url(#pg-rmt-d-g10)" fill-opacity="0.98" stroke="#D8FAEA" stroke-width="0.51" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.69" />
-      <path d="M 95.952 124.095 L 93.377 126.191 L 88.227 126.191 L 85.652 124.095 L 88.227 121.999 L 93.377 121.999 Z" fill="url(#pg-rmt-d-g9)" fill-opacity="0.96" stroke="#D8FAEA" stroke-width="0.58" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.78" />
-      <path d="M 85.652 124.095 L 88.227 126.191 L 93.377 126.191" stroke="#FFFFFF" stroke-width="0.59" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.9" />
-      <path d="M 93.377 126.191 L 93.89 142.188" stroke="#FFFFFF" stroke-width="0.54" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.81" />
-      <path d="M 90.202 128.595 L 93.602 127.945" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 90.202 131.595 L 93.602 130.945" stroke="#D8FAEA" stroke-width="0.52" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.7" />
-      <path d="M 93.206 146.791 L 93.206 149.291" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <path d="M 91.257 147.413 L 91.257 149.913" stroke="#D8FAEA" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.73" />
-      <ellipse cx="90.802" cy="121.695" rx="3.2" ry="3.2" fill="url(#pg-rmt-d-g25)" fill-opacity="0.92" stroke="#D8FAEA" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
-      <ellipse cx="90.802" cy="121.495" rx="0.94" ry="0.94" fill="#C8F338" fill-opacity="0.83" />
+      <g id="rmt26a-active-destination">
+        <ellipse cx="138.703" cy="85.692" rx="6" ry="2.6" fill="#0F3A26" stroke="#DCFF9B" stroke-width="0.64" stroke-opacity="0.78" />
+        <path d="M 134.703 85.692 L 135.703 74.692 L 141.703 74.692 L 142.703 85.692 L 138.703 87.692 Z" fill="url(#pg-rmt26a-d-destination-collar)" stroke="#A2E9BD" stroke-width="0.56" stroke-opacity="0.88" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 138.703 75.692 L 138.703 87.192" fill="none" stroke="#C4F7D8" stroke-width="0.6" stroke-opacity="0.75" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 136.553 82.292 L 137.803 82.912" fill="none" stroke="#DBFEE2" stroke-width="0.47" stroke-opacity="0.88" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 136.553 79.592 L 137.803 80.212" fill="none" stroke="#DBFEE2" stroke-width="0.47" stroke-opacity="0.88" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="138.703" cy="69.692" r="8.15" fill="url(#pg-rmt26a-d-destination-lime)" stroke="#F2FFD5" stroke-width="0.72" stroke-opacity="0.9" />
+        <circle cx="135.703" cy="66.542" r="0.93" fill="#F6FFE4" />
+        <path d="M 135.153 69.942 L 137.753 72.492 L 142.803 67.242" fill="none" stroke="#0B1F16" stroke-width="1.32" stroke-opacity="0.96" stroke-linejoin="round" stroke-linecap="round" />
       </g>
     </g>
   </g>
   <defs>
-    <radialGradient id="pg-rmt-d-g0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(121 116) scale(68 60)">
-      <stop stop-color="#19BA74" stop-opacity="0.3" />
-      <stop offset="0.5" stop-color="#0A5E3B" stop-opacity="0.105" />
-      <stop offset="1" stop-color="#050907" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="pg-rmt-d-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(173 76) scale(47 44)">
-      <stop stop-color="#D8FF68" stop-opacity="0.21" />
-      <stop offset="0.55" stop-color="#6EC936" stop-opacity="0.062" />
-      <stop offset="1" stop-color="#050907" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="pg-rmt-d-g2" x1="71" y1="164" x2="169" y2="164" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pg-rmt26a-d-g2" x1="71" y1="164" x2="169" y2="164" gradientUnits="userSpaceOnUse">
       <stop stop-color="#1E332A" stop-opacity="0.98" />
       <stop offset="0.45" stop-color="#12211B" stop-opacity="0.98" />
       <stop offset="1" stop-color="#070E0B" />
     </linearGradient>
-    <linearGradient id="pg-rmt-d-g3" x1="71" y1="141.5" x2="107.75" y2="213.5" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pg-rmt26a-d-g3" x1="71" y1="141.5" x2="107.75" y2="213.5" gradientUnits="userSpaceOnUse">
       <stop stop-color="#263C32" stop-opacity="0.96" />
       <stop offset="0.55" stop-color="#14221C" stop-opacity="0.98" />
       <stop offset="1" stop-color="#0B1410" />
     </linearGradient>
-    <linearGradient id="pg-rmt-d-g4" x1="71" y1="152.75" x2="110.2" y2="186.5" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pg-rmt26a-d-g4" x1="71" y1="152.75" x2="110.2" y2="186.5" gradientUnits="userSpaceOnUse">
       <stop stop-color="white" stop-opacity="0.95" />
       <stop offset="0.45" stop-color="#D4FBE8" stop-opacity="0.58" />
       <stop offset="1" stop-color="#28A870" stop-opacity="0.14" />
     </linearGradient>
-    <radialGradient id="pg-rmt-d-g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 164) scale(26.46 12.15)">
+    <radialGradient id="pg-rmt26a-d-g5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 164) scale(26.46 12.15)">
       <stop stop-color="#C8F338" stop-opacity="0.8" />
       <stop offset="0.48" stop-color="#1AD482" stop-opacity="0.46" />
       <stop offset="1" stop-color="#082619" stop-opacity="0.05" />
     </radialGradient>
-    <linearGradient id="pg-rmt-d-g9" x1="0" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#42F2A8" stop-opacity="0.86" />
-      <stop offset="0.5" stop-color="#118A58" stop-opacity="0.56" />
-      <stop offset="1" stop-color="#072E1E" stop-opacity="0.22" />
-    </linearGradient>
-    <linearGradient id="pg-rmt-d-g10" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#24C984" stop-opacity="0.72" />
-      <stop offset="0.5" stop-color="#0B5C3C" stop-opacity="0.33" />
-      <stop offset="1" stop-color="#06120D" stop-opacity="0.09" />
-    </linearGradient>
-    <linearGradient id="pg-rmt-d-g11" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#127A4E" stop-opacity="0.53" />
-      <stop offset="0.5" stop-color="#093624" stop-opacity="0.23" />
-      <stop offset="1" stop-color="#050D0A" stop-opacity="0.05" />
-    </linearGradient>
-    <linearGradient id="pg-rmt-d-g15" x1="0" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.92" />
-      <stop offset="0.5" stop-color="#E6FF8F" stop-opacity="0.8" />
-      <stop offset="1" stop-color="#7AC438" stop-opacity="0.4" />
-    </linearGradient>
-    <linearGradient id="pg-rmt-d-g16" x1="0" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.94" />
-      <stop offset="0.5" stop-color="#D8FAEA" stop-opacity="0.68" />
-      <stop offset="1" stop-color="#8ED8B5" stop-opacity="0.12" />
-    </linearGradient>
-    <radialGradient id="pg-rmt-d-g18" cx="0.31" cy="0.29" r="0.74">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
-      <stop offset="0.15" stop-color="#F5FFBA" stop-opacity="0.98" />
-      <stop offset="0.43" stop-color="#C8F338" stop-opacity="0.96" />
-      <stop offset="0.78" stop-color="#6EC936" stop-opacity="0.8" />
-      <stop offset="1" stop-color="#103820" stop-opacity="0.46" />
+    <radialGradient id="pg-rmt26a-d-core" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 127) scale(62 53)" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#19BA74" stop-opacity="0.24" />
+      <stop offset="0.48" stop-color="#0A5E3B" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#050907" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="pg-rmt-d-g19" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#C8F338" stop-opacity="0.45" />
-      <stop offset="0.5" stop-color="#6EC936" stop-opacity="0.2" />
-      <stop offset="1" stop-color="#0A5E3B" stop-opacity="0" />
+    <radialGradient id="pg-rmt26a-d-destination-halo" gradientUnits="userSpaceOnUse" gradientTransform="translate(138.703 69.692) scale(31 29)" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#D8FF68" stop-opacity="0.16" />
+      <stop offset="0.42" stop-color="#6EC936" stop-opacity="0.076" />
+      <stop offset="1" stop-color="#050907" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="pg-rmt-d-g20" x1="0" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#24C984" stop-opacity="0.35" />
-      <stop offset="0.5" stop-color="#0B5C3C" stop-opacity="0.2" />
-      <stop offset="1" stop-color="#06120D" stop-opacity="0.04" />
+    <linearGradient id="pg-rmt26a-d-rail" gradientUnits="userSpaceOnUse" x1="81" y1="151" x2="151" y2="97">
+      <stop offset="0" stop-color="#0B5437" stop-opacity="0.55" />
+      <stop offset="0.23" stop-color="#27996D" stop-opacity="0.82" />
+      <stop offset="0.67" stop-color="#28CE8C" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#9DE988" stop-opacity="0.92" />
     </linearGradient>
-    <radialGradient id="pg-rmt-d-g25" cx="0.31" cy="0.29" r="0.74">
-      <stop offset="0" stop-color="#E8FFF5" stop-opacity="0.95" />
-      <stop offset="0.21" stop-color="#38E89E" stop-opacity="0.84" />
-      <stop offset="0.62" stop-color="#0D6E46" stop-opacity="0.48" />
-      <stop offset="1" stop-color="#071C13" stop-opacity="0.14" />
-    </radialGradient>
-    <linearGradient id="pg-rmt-d-g28" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0C5538" stop-opacity="0.08" />
-      <stop offset="0.5" stop-color="#42F2A8" stop-opacity="0.68" />
-      <stop offset="1" stop-color="#C8F338" stop-opacity="0.81" />
+    <linearGradient id="pg-rmt26a-d-rail-wall" gradientUnits="userSpaceOnUse" x1="105" y1="88" x2="123" y2="170">
+      <stop offset="0" stop-color="#94EDAB" stop-opacity="0.75" />
+      <stop offset="0.42" stop-color="#149861" stop-opacity="0.56" />
+      <stop offset="1" stop-color="#072E1E" stop-opacity="0.82" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-rail-rim" gradientUnits="userSpaceOnUse" x1="79" y1="156" x2="138.703" y2="85.692">
+      <stop offset="0" stop-color="#A0E7C3" stop-opacity="0.58" />
+      <stop offset="0.56" stop-color="#CBFFE7" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#DDFFB1" stop-opacity="0.91" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-route-trace" gradientUnits="userSpaceOnUse" x1="74" y1="153" x2="138.703" y2="85.692">
+      <stop offset="0" stop-color="#40DA8D" stop-opacity="0.42" />
+      <stop offset="0.4" stop-color="#61E6A4" stop-opacity="0.66" />
+      <stop offset="0.84" stop-color="#93F6B8" stop-opacity="0.91" />
+      <stop offset="1" stop-color="#EBFF90" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-dock-3" gradientUnits="userSpaceOnUse" x1="135.703" y1="151.692" x2="141.703" y2="161.692">
+      <stop offset="0" stop-color="#236449" stop-opacity="0.96" />
+      <stop offset="1" stop-color="#081D14" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-east-3" gradientUnits="userSpaceOnUse" x1="134.553" y1="85.692" x2="138.703" y2="155.692">
+      <stop offset="0" stop-color="#53EDAE" stop-opacity="0.74" />
+      <stop offset="0.55" stop-color="#1D8E61" stop-opacity="0.67" />
+      <stop offset="1" stop-color="#0A3825" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-west-3" gradientUnits="userSpaceOnUse" x1="138.703" y1="85.692" x2="142.853" y2="155.692">
+      <stop offset="0" stop-color="#1BA16D" stop-opacity="0.8" />
+      <stop offset="0.52" stop-color="#0E6441" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#06150F" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-dock-0" gradientUnits="userSpaceOnUse" x1="79" y1="164.036" x2="85" y2="174.036">
+      <stop offset="0" stop-color="#236449" stop-opacity="0.96" />
+      <stop offset="1" stop-color="#081D14" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-east-0" gradientUnits="userSpaceOnUse" x1="78.75" y1="152.036" x2="82" y2="168.036">
+      <stop offset="0" stop-color="#53EDAE" stop-opacity="0.74" />
+      <stop offset="0.55" stop-color="#1D8E61" stop-opacity="0.67" />
+      <stop offset="1" stop-color="#0A3825" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-west-0" gradientUnits="userSpaceOnUse" x1="82" y1="152.036" x2="85.25" y2="168.036">
+      <stop offset="0" stop-color="#1BA16D" stop-opacity="0.8" />
+      <stop offset="0.52" stop-color="#0E6441" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#06150F" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-dock-2" gradientUnits="userSpaceOnUse" x1="148.453" y1="166.941" x2="154.453" y2="176.941">
+      <stop offset="0" stop-color="#236449" stop-opacity="0.96" />
+      <stop offset="1" stop-color="#081D14" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-east-2" gradientUnits="userSpaceOnUse" x1="148.203" y1="118.761" x2="151.453" y2="170.941">
+      <stop offset="0" stop-color="#53EDAE" stop-opacity="0.74" />
+      <stop offset="0.55" stop-color="#1D8E61" stop-opacity="0.67" />
+      <stop offset="1" stop-color="#0A3825" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-west-2" gradientUnits="userSpaceOnUse" x1="151.453" y1="118.761" x2="154.703" y2="170.941">
+      <stop offset="0" stop-color="#1BA16D" stop-opacity="0.8" />
+      <stop offset="0.52" stop-color="#0E6441" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#06150F" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-dock-1" gradientUnits="userSpaceOnUse" x1="113.402" y1="177.979" x2="119.402" y2="187.979">
+      <stop offset="0" stop-color="#236449" stop-opacity="0.96" />
+      <stop offset="1" stop-color="#081D14" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-east-1" gradientUnits="userSpaceOnUse" x1="113.152" y1="147.619" x2="116.402" y2="181.979">
+      <stop offset="0" stop-color="#53EDAE" stop-opacity="0.74" />
+      <stop offset="0.55" stop-color="#1D8E61" stop-opacity="0.67" />
+      <stop offset="1" stop-color="#0A3825" stop-opacity="0.84" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-strut-west-1" gradientUnits="userSpaceOnUse" x1="116.402" y1="147.619" x2="119.652" y2="181.979">
+      <stop offset="0" stop-color="#1BA16D" stop-opacity="0.8" />
+      <stop offset="0.52" stop-color="#0E6441" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#06150F" stop-opacity="0.76" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-marker-0" gradientUnits="userSpaceOnUse" x1="80" y1="144.036" x2="85" y2="154.036">
+      <stop offset="0" stop-color="#ABFFDB" stop-opacity="0.98" />
+      <stop offset="0.49" stop-color="#31C78D" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#0B4C33" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-marker-1" gradientUnits="userSpaceOnUse" x1="114.402" y1="139.619" x2="119.402" y2="149.619">
+      <stop offset="0" stop-color="#ABFFDB" stop-opacity="0.98" />
+      <stop offset="0.49" stop-color="#31C78D" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#0B4C33" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-marker-2" gradientUnits="userSpaceOnUse" x1="149.453" y1="110.761" x2="154.453" y2="120.761">
+      <stop offset="0" stop-color="#ABFFDB" stop-opacity="0.98" />
+      <stop offset="0.49" stop-color="#31C78D" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#0B4C33" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-destination-collar" gradientUnits="userSpaceOnUse" x1="135.703" y1="69.692" x2="144.703" y2="87.692">
+      <stop offset="0" stop-color="#67E2A5" stop-opacity="0.97" />
+      <stop offset="0.48" stop-color="#197D50" stop-opacity="0.96" />
+      <stop offset="1" stop-color="#0B2C1E" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="pg-rmt26a-d-destination-lime" gradientUnits="userSpaceOnUse" x1="133.703" y1="63.692" x2="145.703" y2="78.692">
+      <stop offset="0" stop-color="#F5FFBA" stop-opacity="0.99" />
+      <stop offset="0.47" stop-color="#C8F338" stop-opacity="0.97" />
+      <stop offset="1" stop-color="#589D35" stop-opacity="0.95" />
     </linearGradient>
   </defs>
 </svg>

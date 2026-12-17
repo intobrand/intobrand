@@ -2,9 +2,11 @@
 
 **Design assets that stay on brand.**
 
-Original visual asset collections proved inside cohesive brand worlds, shipped with paired light/dark vector files and the matching AI style skills behind them—so icon #101 still belongs with icons #1–100.
+Original icon and 2.5D illustration collections proved inside cohesive brand worlds, shipped with paired light/dark pure-vector files and the matching AI style skills behind them—so what you make next still belongs.
 
 - **Website**: [intobrand.design](https://intobrand.design)
+- **Icon Sets**: [intobrand.design/icons](https://intobrand.design/icons)
+- **Illustration Sets**: [intobrand.design/illustrations](https://intobrand.design/illustrations)
 - **Documentation**: [intobrand.design/docs](https://intobrand.design/docs)
 - **X**: [@intobrandHQ](https://x.com/intobrandHQ)
 - **Contact**: [hello@intobrand.design](mailto:hello@intobrand.design)
@@ -24,39 +26,50 @@ Original visual asset collections proved inside cohesive brand worlds, shipped w
 
 > Browse, recolor, and copy every icon interactively at **[intobrand.design/icons/prism-cut](https://intobrand.design/icons/prism-cut)** or inspect the full skill package in [`skills/prism-cut-icons/`](skills/prism-cut-icons/).
 
+### 02 · Prism Glass Illustrations
+
+30 paired dark (`#050907`) and pure-white (`#FFFFFF`) 2.5D isometric pure-vector SVG illustrations (**60 pure-vector files**) built on a transparent `240×240` canvas with precision square/round hardware bases, smoked-emerald translucent glass depth, and restrained Signal Lime highlights. Zero embedded rasters, zero `<filter>` blur issues, zero SVG `A` arc flips.
+
+<table>
+  <tr><td align="center" width="110"><img src="skills/prism-glass-illustrations/assets/illustrations/dark/local-payments.svg" width="76" height="76" alt="local-payments"/><br/><sub><code>local-payments</code></sub></td><td align="center" width="110"><img src="skills/prism-glass-illustrations/assets/illustrations/dark/agent-orchestration.svg" width="76" height="76" alt="agent-orchestration"/><br/><sub><code>agent-orchestration</code></sub></td><td align="center" width="110"><img src="skills/prism-glass-illustrations/assets/illustrations/dark/multi-entity-access.svg" width="76" height="76" alt="multi-entity-access"/><br/><sub><code>multi-entity-access</code></sub></td><td align="center" width="110"><img src="skills/prism-glass-illustrations/assets/illustrations/dark/yield-optimization.svg" width="76" height="76" alt="yield-optimization"/><br/><sub><code>yield-optimization</code></sub></td></tr>
+</table>
+
+> Browse dark &amp; pure-white pairs interactively at **[intobrand.design/illustrations/prism-glass](https://intobrand.design/illustrations/prism-glass)** or inspect the full skill package in [`skills/prism-glass-illustrations/`](skills/prism-glass-illustrations/).
+
 ---
 
-## Install the AI Style Skill (Extend Beyond Icon #100)
+## Install the AI Style Skills
 
-Give your coding or design agent the **Prism Cut Icons** skill so it can draw icon #101, #102, and beyond in the exact same geometry, keyline proportions, and dual-polarity emerald wash—and verify every output with the bundled strict SVG auditor.
+Give your coding or design agent the matching style skill so it can draw **icon #101+** or **illustration #31+** in the exact same geometry, material depth, and dual-polarity calibration—and verify every output with the bundled strict SVG auditors.
 
 ### Option 1 · Skills CLI (Claude Code, Cursor, Codex, Antigravity)
 
 ```bash
+# Prism Cut Icons (100 paired 48x48 SVGs)
 npx skills add intobrand/intobrand --skill prism-cut-icons
+
+# Prism Glass Illustrations (30 paired 240x240 2.5D SVGs)
+npx skills add intobrand/intobrand --skill prism-glass-illustrations
 ```
 
 ### Option 2 · Clone Directly into Your Agent Skills Directory
 
 ```bash
 # Claude Code
-git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R /tmp/ib/skills/prism-cut-icons ~/.claude/skills/
+git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R /tmp/ib/skills/* ~/.claude/skills/
 
 # Codex / Universal Agent Skills
-git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R /tmp/ib/skills/prism-cut-icons ~/.agents/skills/
-```
-
-### Example Prompt
-
-```text
-Use the Prism Cut Icons skill to draw a cross-border refund icon.
-Return matching 48 × 48 SVGs for light and dark backgrounds, then run the included strict audit.
+git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R /tmp/ib/skills/* ~/.agents/skills/
 ```
 
 ### Verify Generated SVGs
 
 ```bash
+# Icons (48x48, 3.6px sharp geometric)
 python3 skills/prism-cut-icons/scripts/icon_audit.py path/to/generated/ --mode expressive --safe-inset 4 --strict
+
+# Illustrations (240x240, pure-vector 2.5D isometric)
+python3 skills/prism-glass-illustrations/scripts/illustration_audit.py path/to/generated/ --mode isometric-25d --expected-canvas 240x240 --safe-inset 12 --strict
 ```
 
 ---
@@ -65,30 +78,16 @@ python3 skills/prism-cut-icons/scripts/icon_audit.py path/to/generated/ --mode e
 
 ```text
 intobrand/
-├── LICENSE.txt                              # intobrand Free Commercial License v1.0
+├── LICENSE.txt                                    # intobrand Free Commercial License v1.0
 ├── README.md
 └── skills/
-    └── prism-cut-icons/
-        ├── SKILL.md                         # Full geometric, color, seam & craft specification
-        ├── README.md                        # Package quick start & token summary
-        ├── LICENSE.txt                      # Free Commercial License v1.0
-        ├── spec.json                        # Machine-readable tokens (48x48, 3.6px, light/dark stops)
-        ├── assets/
-        │   ├── manifest.json                # Catalog of all 100 icons & categories
-        │   ├── keyline-grid-48px.svg        # Physical 48x48 optical keyline grid for Figma
-        │   └── icons/
-        │       ├── light/                   # 100 light-surface SVGs (#0B1F16 ink + #0A6842 wash)
-        │       └── dark/                    # 100 dark-surface SVGs (#F4F1E8 ink + emerald wash)
-        ├── examples/
-        │   ├── light/                       # 8 light anchor SVGs
-        │   └── dark/                        # 8 dark anchor SVGs
-        └── scripts/
-            └── icon_audit.py                # Zero-dependency Python 3 strict SVG validator
+    ├── prism-cut-icons/                           # 100 paired SVGs (200 files) + SKILL.md + icon_audit.py
+    └── prism-glass-illustrations/                 # 30 paired 2.5D SVGs (60 files) + SKILL.md + illustration_audit.py
 ```
 
 ---
 
-## Full 100-Icon Index
+## Full 100-Icon Index (`prism-cut-icons`)
 
 | Category | Count | Slugs |
 | :--- | :---: | :--- |
@@ -97,6 +96,18 @@ intobrand/
 | **Workspace & Operations** | 32 | `users-team`, `calendar-schedule`, `inbox-unified`, `bell-alert`, `folder-archive`, `search-discovery`, `sliders-control`, `layers-stack`, `cloud-deploy`, `webhook-event`, `terminal-cli`, `git-branch`, `code-diff`, `workspace-grid`, `command-palette`, `cron-schedule`, `background-job`, `plugin-puzzle`, `markdown-doc`, `canvas-board`, `clipboard-copy`, `version-history`, `tag-label`, `bookmark-pin`, `export-package`, `kanban-board`, `checklist-tasks`, `comment-thread`, `mention-at`, `share-link`, `approval-gate`, `focus-mode` |
 | **Security & Trust** | 11 | `shield-verified`, `lock-vault`, `key-access`, `fingerprint-id`, `eye-privacy`, `audit-check`, `seal-trust`, `kyc-verify`, `role-permissions`, `secret-env`, `sandbox-isolation` |
 | **Analytics & Performance** | 10 | `analytics-pulse`, `smart-scan`, `instant-speed`, `pie-allocation`, `trend-forecast`, `target-precision`, `radar-monitor`, `pulse-live`, `token-usage`, `trace-span` |
+
+---
+
+## Full 30-Illustration Index (`prism-glass-illustrations`)
+
+| Category | Count | Slugs |
+| :--- | :---: | :--- |
+| **FinTech & Treasury** | 13 | `local-payments`, `treasury`, `card-controls`, `global-payroll`, `reconciliation`, `credit-underwriting`, `fx-settlement`, `vendor-payouts`, `cashflow-forecast`, `currency-balances`, `invoice-automation`, `tax-compliance`, `yield-optimization` |
+| **AI, Agents & Dev** | 7 | `api-webhooks`, `smart-routing`, `sandbox-isolation`, `code-deployment`, `agent-orchestration`, `vector-memory`, `realtime-streaming` |
+| **Security & Access** | 4 | `escrow-vault`, `multi-entity-access`, `fraud-shield`, `zero-trust-gate` |
+| **Workspace & Collab** | 4 | `smart-filter`, `workspace-ready`, `roadmap-timeline`, `version-history` |
+| **Cloud & Infra** | 2 | `cloud-migration`, `uptime-monitor` |
 
 ---
 
@@ -111,5 +122,5 @@ Design & engineering contributors: **[intobrand](https://github.com/intobrand)**
 
 Released under the **[intobrand Free Commercial License v1.0](LICENSE.txt)**:
 
-- **Allowed**: Unlimited personal, commercial, and client projects (websites, apps, presentations, campaigns); recoloring, resizing, and modifying SVGs; generating new matching icons with the Prism Cut Style Skill. No attribution required.
-- **Not Allowed**: Reselling, sublicensing, or redistributing the icon set (or substantial parts of it) as a standalone icon pack, stock library, template marketplace bundle, or competing design-asset repository.
+- **Allowed**: Unlimited personal, commercial, and client projects (websites, apps, presentations, campaigns); recoloring, resizing, and modifying SVGs; generating new matching icons and illustrations with the bundled Style Skills. No attribution required.
+- **Not Allowed**: Reselling, sublicensing, or redistributing any icon or illustration set (or substantial parts of it) as a standalone asset pack, stock library, template marketplace bundle, or competing design-asset repository.

@@ -1,0 +1,50 @@
+{
+  "slug": "compass-explore",
+  "layers": [
+    {
+      "color": "cobalt",
+      "shapes": [
+        {
+          "kind": "stroke",
+          "closed": true,
+          "width": 3.8,
+          "roughness": 0.56,
+          "wobble": 0.24,
+          "pts": {
+            "type": "ellipse",
+            "cx": 24,
+            "cy": 24,
+            "rx": 16.5,
+            "ry": 16.1,
+            "tilt": -8
+          }
+        },
+        {
+          "kind": "fill",
+          "pores": 2,
+          "flecks": 0,
+          "roughness": 0.44,
+          "wobble": 0.14,
+          "pts": [
+            [
+              29.8,
+              17.6
+            ],
+            [
+              26.0,
+              26.2
+            ],
+            [
+              18.2,
+              30.4
+            ],
+            [
+              22.0,
+              21.8
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

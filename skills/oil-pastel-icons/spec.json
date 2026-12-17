@@ -1,0 +1,43 @@
+{
+  "name": "oil-pastel-icons",
+  "display_name": "Oil Pastel Icons",
+  "version": "1.1.0",
+  "canvas": {
+    "width": 48,
+    "height": 48,
+    "safe_inset": 4
+  },
+  "style": {
+    "audit_mode": "expressive",
+    "stroke_weights": [3.8],
+    "secondary_stroke_weights": [2.4],
+    "linecap": null,
+    "linejoin": null,
+    "color_mode": "studio-pastel-box",
+    "fill_rule": "evenodd"
+  },
+  "surfaces": {
+    "light": {
+      "bg": "#F8F7F4",
+      "palette": {
+        "charcoal": "#171717",
+        "cobalt": "#2347B8",
+        "marigold": "#F4C44E",
+        "rose": "#EA83A8",
+        "pine": "#215C33",
+        "vermilion": "#DB5A2A"
+      }
+    },
+    "dark": {
+      "bg": "#161618",
+      "palette": {
+        "charcoal": "#F2F0EA",
+        "cobalt": "#5B84FF",
+        "marigold": "#F7CC5C",
+        "rose": "#F08FB2",
+        "pine": "#44B56A",
+        "vermilion": "#EA6D3E"
+      }
+    }
+  }
+}

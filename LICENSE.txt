@@ -17,7 +17,13 @@ template marketplace bundle, or competing design-asset repository.
 The "beryl" concept fintech identity shown in website previews is an original
 demonstration brand created by intobrand and is not covered by trademark transfer.
 
-4. DISCLAIMER
+4. OIL PASTEL ICONS
+Oil Pastel Icons and its bundled Style Skill are distributed under the collection
+license in skills/oil-pastel-icons/LICENSE.txt. Its commercial-use grant,
+standalone redistribution restrictions, and showcase exclusions apply to that
+collection. The preceding concept brand notice applies to beryl, not Oil Pastel.
+
+5. DISCLAIMER
 Provided "as is", without warranty of any kind.
 
 Contact: hello@intobrand.design

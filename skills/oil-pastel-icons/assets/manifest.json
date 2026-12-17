@@ -1,0 +1,1107 @@
+{
+  "name": "Oil Pastel Icons",
+  "version": "1.1.0",
+  "count": 100,
+  "icons": [
+    {
+      "id": 1,
+      "slug": "camera-visual",
+      "group": "Creative & Media",
+      "tags": [
+        "camera",
+        "visual"
+      ],
+      "file": "assets/icons/camera-visual.svg",
+      "dark": "assets/dark/camera-visual.svg"
+    },
+    {
+      "id": 2,
+      "slug": "chat-dialogue",
+      "group": "Community & Joy",
+      "tags": [
+        "chat",
+        "dialogue"
+      ],
+      "file": "assets/icons/chat-dialogue.svg",
+      "dark": "assets/dark/chat-dialogue.svg"
+    },
+    {
+      "id": 3,
+      "slug": "crown-premium",
+      "group": "Navigation & Goals",
+      "tags": [
+        "crown",
+        "premium"
+      ],
+      "file": "assets/icons/crown-premium.svg",
+      "dark": "assets/dark/crown-premium.svg"
+    },
+    {
+      "id": 4,
+      "slug": "globe-network",
+      "group": "Community & Joy",
+      "tags": [
+        "globe",
+        "network"
+      ],
+      "file": "assets/icons/globe-network.svg",
+      "dark": "assets/dark/globe-network.svg"
+    },
+    {
+      "id": 5,
+      "slug": "heart-vitality",
+      "group": "Community & Joy",
+      "tags": [
+        "heart",
+        "vitality"
+      ],
+      "file": "assets/icons/heart-vitality.svg",
+      "dark": "assets/dark/heart-vitality.svg"
+    },
+    {
+      "id": 6,
+      "slug": "idea-spark",
+      "group": "Creative & Media",
+      "tags": [
+        "idea",
+        "spark"
+      ],
+      "file": "assets/icons/idea-spark.svg",
+      "dark": "assets/dark/idea-spark.svg"
+    },
+    {
+      "id": 7,
+      "slug": "lightning-speed",
+      "group": "Nature & Energy",
+      "tags": [
+        "lightning",
+        "speed"
+      ],
+      "file": "assets/icons/lightning-speed.svg",
+      "dark": "assets/dark/lightning-speed.svg"
+    },
+    {
+      "id": 8,
+      "slug": "sun-energy",
+      "group": "Nature & Energy",
+      "tags": [
+        "sun",
+        "energy"
+      ],
+      "file": "assets/icons/sun-energy.svg",
+      "dark": "assets/dark/sun-energy.svg"
+    },
+    {
+      "id": 9,
+      "slug": "compass-explore",
+      "group": "Navigation & Goals",
+      "tags": [
+        "compass",
+        "explore"
+      ],
+      "file": "assets/icons/compass-explore.svg",
+      "dark": "assets/dark/compass-explore.svg"
+    },
+    {
+      "id": 10,
+      "slug": "flag-milestone",
+      "group": "Navigation & Goals",
+      "tags": [
+        "flag",
+        "milestone"
+      ],
+      "file": "assets/icons/flag-milestone.svg",
+      "dark": "assets/dark/flag-milestone.svg"
+    },
+    {
+      "id": 11,
+      "slug": "leaf-organic",
+      "group": "Nature & Energy",
+      "tags": [
+        "leaf",
+        "organic"
+      ],
+      "file": "assets/icons/leaf-organic.svg",
+      "dark": "assets/dark/leaf-organic.svg"
+    },
+    {
+      "id": 12,
+      "slug": "moon-dark",
+      "group": "Nature & Energy",
+      "tags": [
+        "moon",
+        "dark"
+      ],
+      "file": "assets/icons/moon-dark.svg",
+      "dark": "assets/dark/moon-dark.svg"
+    },
+    {
+      "id": 13,
+      "slug": "music-notes",
+      "group": "Creative & Media",
+      "tags": [
+        "music",
+        "notes"
+      ],
+      "file": "assets/icons/music-notes.svg",
+      "dark": "assets/dark/music-notes.svg"
+    },
+    {
+      "id": 14,
+      "slug": "play-motion",
+      "group": "Creative & Media",
+      "tags": [
+        "play",
+        "motion"
+      ],
+      "file": "assets/icons/play-motion.svg",
+      "dark": "assets/dark/play-motion.svg"
+    },
+    {
+      "id": 15,
+      "slug": "shield-verified",
+      "group": "Trust & Product",
+      "tags": [
+        "shield",
+        "verified"
+      ],
+      "file": "assets/icons/shield-verified.svg",
+      "dark": "assets/dark/shield-verified.svg"
+    },
+    {
+      "id": 16,
+      "slug": "star-review",
+      "group": "Navigation & Goals",
+      "tags": [
+        "star",
+        "review"
+      ],
+      "file": "assets/icons/star-review.svg",
+      "dark": "assets/dark/star-review.svg"
+    },
+    {
+      "id": 17,
+      "slug": "palette-brand",
+      "group": "Creative & Media",
+      "tags": [
+        "palette",
+        "brand"
+      ],
+      "file": "assets/icons/palette-brand.svg",
+      "dark": "assets/dark/palette-brand.svg"
+    },
+    {
+      "id": 18,
+      "slug": "pen-craft",
+      "group": "Creative & Media",
+      "tags": [
+        "pen",
+        "craft"
+      ],
+      "file": "assets/icons/pen-craft.svg",
+      "dark": "assets/dark/pen-craft.svg"
+    },
+    {
+      "id": 19,
+      "slug": "spark-magic",
+      "group": "Creative & Media",
+      "tags": [
+        "spark",
+        "magic"
+      ],
+      "file": "assets/icons/spark-magic.svg",
+      "dark": "assets/dark/spark-magic.svg"
+    },
+    {
+      "id": 20,
+      "slug": "mic-voice",
+      "group": "Creative & Media",
+      "tags": [
+        "mic",
+        "voice"
+      ],
+      "file": "assets/icons/mic-voice.svg",
+      "dark": "assets/dark/mic-voice.svg"
+    },
+    {
+      "id": 21,
+      "slug": "book-editorial",
+      "group": "Creative & Media",
+      "tags": [
+        "book",
+        "editorial"
+      ],
+      "file": "assets/icons/book-editorial.svg",
+      "dark": "assets/dark/book-editorial.svg"
+    },
+    {
+      "id": 22,
+      "slug": "frame-canvas",
+      "group": "Creative & Media",
+      "tags": [
+        "frame",
+        "canvas"
+      ],
+      "file": "assets/icons/frame-canvas.svg",
+      "dark": "assets/dark/frame-canvas.svg"
+    },
+    {
+      "id": 23,
+      "slug": "flame-passion",
+      "group": "Nature & Energy",
+      "tags": [
+        "flame",
+        "passion"
+      ],
+      "file": "assets/icons/flame-passion.svg",
+      "dark": "assets/dark/flame-passion.svg"
+    },
+    {
+      "id": 24,
+      "slug": "mountain-adventure",
+      "group": "Nature & Energy",
+      "tags": [
+        "mountain",
+        "adventure"
+      ],
+      "file": "assets/icons/mountain-adventure.svg",
+      "dark": "assets/dark/mountain-adventure.svg"
+    },
+    {
+      "id": 25,
+      "slug": "water-hydration",
+      "group": "Nature & Energy",
+      "tags": [
+        "water",
+        "hydration"
+      ],
+      "file": "assets/icons/water-hydration.svg",
+      "dark": "assets/dark/water-hydration.svg"
+    },
+    {
+      "id": 26,
+      "slug": "wind-breeze",
+      "group": "Nature & Energy",
+      "tags": [
+        "wind",
+        "breeze"
+      ],
+      "file": "assets/icons/wind-breeze.svg",
+      "dark": "assets/dark/wind-breeze.svg"
+    },
+    {
+      "id": 27,
+      "slug": "tree-growth",
+      "group": "Nature & Energy",
+      "tags": [
+        "tree",
+        "growth"
+      ],
+      "file": "assets/icons/tree-growth.svg",
+      "dark": "assets/dark/tree-growth.svg"
+    },
+    {
+      "id": 28,
+      "slug": "flower-bloom",
+      "group": "Nature & Energy",
+      "tags": [
+        "flower",
+        "bloom"
+      ],
+      "file": "assets/icons/flower-bloom.svg",
+      "dark": "assets/dark/flower-bloom.svg"
+    },
+    {
+      "id": 29,
+      "slug": "smile-joy",
+      "group": "Community & Joy",
+      "tags": [
+        "smile",
+        "joy"
+      ],
+      "file": "assets/icons/smile-joy.svg",
+      "dark": "assets/dark/smile-joy.svg"
+    },
+    {
+      "id": 30,
+      "slug": "users-community",
+      "group": "Community & Joy",
+      "tags": [
+        "users",
+        "community"
+      ],
+      "file": "assets/icons/users-community.svg",
+      "dark": "assets/dark/users-community.svg"
+    },
+    {
+      "id": 31,
+      "slug": "bell-alert",
+      "group": "Community & Joy",
+      "tags": [
+        "bell",
+        "alert"
+      ],
+      "file": "assets/icons/bell-alert.svg",
+      "dark": "assets/dark/bell-alert.svg"
+    },
+    {
+      "id": 32,
+      "slug": "broadcast-reach",
+      "group": "Community & Joy",
+      "tags": [
+        "broadcast",
+        "reach"
+      ],
+      "file": "assets/icons/broadcast-reach.svg",
+      "dark": "assets/dark/broadcast-reach.svg"
+    },
+    {
+      "id": 33,
+      "slug": "hand-peace",
+      "group": "Community & Joy",
+      "tags": [
+        "hand",
+        "peace"
+      ],
+      "file": "assets/icons/hand-peace.svg",
+      "dark": "assets/dark/hand-peace.svg"
+    },
+    {
+      "id": 34,
+      "slug": "rocket-launch",
+      "group": "Navigation & Goals",
+      "tags": [
+        "rocket",
+        "launch"
+      ],
+      "file": "assets/icons/rocket-launch.svg",
+      "dark": "assets/dark/rocket-launch.svg"
+    },
+    {
+      "id": 35,
+      "slug": "target-precision",
+      "group": "Navigation & Goals",
+      "tags": [
+        "target",
+        "precision"
+      ],
+      "file": "assets/icons/target-precision.svg",
+      "dark": "assets/dark/target-precision.svg"
+    },
+    {
+      "id": 36,
+      "slug": "planet-orbit",
+      "group": "Navigation & Goals",
+      "tags": [
+        "planet",
+        "orbit"
+      ],
+      "file": "assets/icons/planet-orbit.svg",
+      "dark": "assets/dark/planet-orbit.svg"
+    },
+    {
+      "id": 37,
+      "slug": "arrow-forward",
+      "group": "Navigation & Goals",
+      "tags": [
+        "arrow",
+        "forward"
+      ],
+      "file": "assets/icons/arrow-forward.svg",
+      "dark": "assets/dark/arrow-forward.svg"
+    },
+    {
+      "id": 38,
+      "slug": "coffee-ritual",
+      "group": "Lifestyle",
+      "tags": [
+        "coffee",
+        "ritual"
+      ],
+      "file": "assets/icons/coffee-ritual.svg",
+      "dark": "assets/dark/coffee-ritual.svg"
+    },
+    {
+      "id": 39,
+      "slug": "pulse-live",
+      "group": "Lifestyle",
+      "tags": [
+        "pulse",
+        "live"
+      ],
+      "file": "assets/icons/pulse-live.svg",
+      "dark": "assets/dark/pulse-live.svg"
+    },
+    {
+      "id": 40,
+      "slug": "bicycle-ride",
+      "group": "Lifestyle",
+      "tags": [
+        "bicycle",
+        "ride"
+      ],
+      "file": "assets/icons/bicycle-ride.svg",
+      "dark": "assets/dark/bicycle-ride.svg"
+    },
+    {
+      "id": 41,
+      "slug": "home-sanctuary",
+      "group": "Lifestyle",
+      "tags": [
+        "home",
+        "sanctuary"
+      ],
+      "file": "assets/icons/home-sanctuary.svg",
+      "dark": "assets/dark/home-sanctuary.svg"
+    },
+    {
+      "id": 42,
+      "slug": "clock-rhythm",
+      "group": "Lifestyle",
+      "tags": [
+        "clock",
+        "rhythm"
+      ],
+      "file": "assets/icons/clock-rhythm.svg",
+      "dark": "assets/dark/clock-rhythm.svg"
+    },
+    {
+      "id": 43,
+      "slug": "gift-reward",
+      "group": "Lifestyle",
+      "tags": [
+        "gift",
+        "reward"
+      ],
+      "file": "assets/icons/gift-reward.svg",
+      "dark": "assets/dark/gift-reward.svg"
+    },
+    {
+      "id": 44,
+      "slug": "ticket-event",
+      "group": "Trust & Product",
+      "tags": [
+        "ticket",
+        "event"
+      ],
+      "file": "assets/icons/ticket-event.svg",
+      "dark": "assets/dark/ticket-event.svg"
+    },
+    {
+      "id": 45,
+      "slug": "lock-vault",
+      "group": "Trust & Product",
+      "tags": [
+        "lock",
+        "vault"
+      ],
+      "file": "assets/icons/lock-vault.svg",
+      "dark": "assets/dark/lock-vault.svg"
+    },
+    {
+      "id": 46,
+      "slug": "key-access",
+      "group": "Trust & Product",
+      "tags": [
+        "key",
+        "access"
+      ],
+      "file": "assets/icons/key-access.svg",
+      "dark": "assets/dark/key-access.svg"
+    },
+    {
+      "id": 47,
+      "slug": "search-discovery",
+      "group": "Trust & Product",
+      "tags": [
+        "search",
+        "discovery"
+      ],
+      "file": "assets/icons/search-discovery.svg",
+      "dark": "assets/dark/search-discovery.svg"
+    },
+    {
+      "id": 48,
+      "slug": "bookmark-curated",
+      "group": "Trust & Product",
+      "tags": [
+        "bookmark",
+        "curated"
+      ],
+      "file": "assets/icons/bookmark-curated.svg",
+      "dark": "assets/dark/bookmark-curated.svg"
+    },
+    {
+      "id": 49,
+      "slug": "folder-archive",
+      "group": "Trust & Product",
+      "tags": [
+        "folder",
+        "archive"
+      ],
+      "file": "assets/icons/folder-archive.svg",
+      "dark": "assets/dark/folder-archive.svg"
+    },
+    {
+      "id": 50,
+      "slug": "layers-stack",
+      "group": "Trust & Product",
+      "tags": [
+        "layers",
+        "stack"
+      ],
+      "file": "assets/icons/layers-stack.svg",
+      "dark": "assets/dark/layers-stack.svg"
+    },
+    {
+      "id": 51,
+      "slug": "headphones-listen",
+      "group": "Creative & Media",
+      "tags": [
+        "headphones",
+        "listen"
+      ],
+      "file": "assets/icons/headphones-listen.svg",
+      "dark": "assets/dark/headphones-listen.svg"
+    },
+    {
+      "id": 52,
+      "slug": "vinyl-record",
+      "group": "Creative & Media",
+      "tags": [
+        "vinyl",
+        "record"
+      ],
+      "file": "assets/icons/vinyl-record.svg",
+      "dark": "assets/dark/vinyl-record.svg"
+    },
+    {
+      "id": 53,
+      "slug": "clapper-film",
+      "group": "Creative & Media",
+      "tags": [
+        "clapper",
+        "film"
+      ],
+      "file": "assets/icons/clapper-film.svg",
+      "dark": "assets/dark/clapper-film.svg"
+    },
+    {
+      "id": 54,
+      "slug": "brush-paint",
+      "group": "Creative & Media",
+      "tags": [
+        "brush",
+        "paint"
+      ],
+      "file": "assets/icons/brush-paint.svg",
+      "dark": "assets/dark/brush-paint.svg"
+    },
+    {
+      "id": 55,
+      "slug": "scissors-cut",
+      "group": "Creative & Media",
+      "tags": [
+        "scissors",
+        "cut"
+      ],
+      "file": "assets/icons/scissors-cut.svg",
+      "dark": "assets/dark/scissors-cut.svg"
+    },
+    {
+      "id": 56,
+      "slug": "puzzle-fit",
+      "group": "Creative & Media",
+      "tags": [
+        "puzzle",
+        "fit"
+      ],
+      "file": "assets/icons/puzzle-fit.svg",
+      "dark": "assets/dark/puzzle-fit.svg"
+    },
+    {
+      "id": 57,
+      "slug": "easel-studio",
+      "group": "Creative & Media",
+      "tags": [
+        "easel",
+        "studio"
+      ],
+      "file": "assets/icons/easel-studio.svg",
+      "dark": "assets/dark/easel-studio.svg"
+    },
+    {
+      "id": 58,
+      "slug": "dice-chance",
+      "group": "Creative & Media",
+      "tags": [
+        "dice",
+        "chance"
+      ],
+      "file": "assets/icons/dice-chance.svg",
+      "dark": "assets/dark/dice-chance.svg"
+    },
+    {
+      "id": 59,
+      "slug": "feather-writing",
+      "group": "Creative & Media",
+      "tags": [
+        "feather",
+        "writing"
+      ],
+      "file": "assets/icons/feather-writing.svg",
+      "dark": "assets/dark/feather-writing.svg"
+    },
+    {
+      "id": 60,
+      "slug": "drum-rhythm",
+      "group": "Creative & Media",
+      "tags": [
+        "drum",
+        "rhythm"
+      ],
+      "file": "assets/icons/drum-rhythm.svg",
+      "dark": "assets/dark/drum-rhythm.svg"
+    },
+    {
+      "id": 61,
+      "slug": "rain-cloud",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "rain",
+        "cloud"
+      ],
+      "file": "assets/icons/rain-cloud.svg",
+      "dark": "assets/dark/rain-cloud.svg"
+    },
+    {
+      "id": 62,
+      "slug": "rainbow-hope",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "rainbow",
+        "hope"
+      ],
+      "file": "assets/icons/rainbow-hope.svg",
+      "dark": "assets/dark/rainbow-hope.svg"
+    },
+    {
+      "id": 63,
+      "slug": "butterfly-change",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "butterfly",
+        "change"
+      ],
+      "file": "assets/icons/butterfly-change.svg",
+      "dark": "assets/dark/butterfly-change.svg"
+    },
+    {
+      "id": 64,
+      "slug": "mushroom-forest",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "mushroom",
+        "forest"
+      ],
+      "file": "assets/icons/mushroom-forest.svg",
+      "dark": "assets/dark/mushroom-forest.svg"
+    },
+    {
+      "id": 65,
+      "slug": "cactus-desert",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "cactus",
+        "desert"
+      ],
+      "file": "assets/icons/cactus-desert.svg",
+      "dark": "assets/dark/cactus-desert.svg"
+    },
+    {
+      "id": 66,
+      "slug": "snow-crystal",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "snow",
+        "crystal"
+      ],
+      "file": "assets/icons/snow-crystal.svg",
+      "dark": "assets/dark/snow-crystal.svg"
+    },
+    {
+      "id": 67,
+      "slug": "paw-companion",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "paw",
+        "companion"
+      ],
+      "file": "assets/icons/paw-companion.svg",
+      "dark": "assets/dark/paw-companion.svg"
+    },
+    {
+      "id": 68,
+      "slug": "fish-ocean",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "fish",
+        "ocean"
+      ],
+      "file": "assets/icons/fish-ocean.svg",
+      "dark": "assets/dark/fish-ocean.svg"
+    },
+    {
+      "id": 69,
+      "slug": "acorn-seed",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "acorn",
+        "seed"
+      ],
+      "file": "assets/icons/acorn-seed.svg",
+      "dark": "assets/dark/acorn-seed.svg"
+    },
+    {
+      "id": 70,
+      "slug": "honey-bee",
+      "group": "Nature & Wildlife",
+      "tags": [
+        "honey",
+        "bee"
+      ],
+      "file": "assets/icons/honey-bee.svg",
+      "dark": "assets/dark/honey-bee.svg"
+    },
+    {
+      "id": 71,
+      "slug": "pin-location",
+      "group": "Travel & Places",
+      "tags": [
+        "pin",
+        "location"
+      ],
+      "file": "assets/icons/pin-location.svg",
+      "dark": "assets/dark/pin-location.svg"
+    },
+    {
+      "id": 72,
+      "slug": "tent-camp",
+      "group": "Travel & Places",
+      "tags": [
+        "tent",
+        "camp"
+      ],
+      "file": "assets/icons/tent-camp.svg",
+      "dark": "assets/dark/tent-camp.svg"
+    },
+    {
+      "id": 73,
+      "slug": "sail-voyage",
+      "group": "Travel & Places",
+      "tags": [
+        "sail",
+        "voyage"
+      ],
+      "file": "assets/icons/sail-voyage.svg",
+      "dark": "assets/dark/sail-voyage.svg"
+    },
+    {
+      "id": 74,
+      "slug": "suitcase-travel",
+      "group": "Travel & Places",
+      "tags": [
+        "suitcase",
+        "travel"
+      ],
+      "file": "assets/icons/suitcase-travel.svg",
+      "dark": "assets/dark/suitcase-travel.svg"
+    },
+    {
+      "id": 75,
+      "slug": "train-rail",
+      "group": "Travel & Places",
+      "tags": [
+        "train",
+        "rail"
+      ],
+      "file": "assets/icons/train-rail.svg",
+      "dark": "assets/dark/train-rail.svg"
+    },
+    {
+      "id": 76,
+      "slug": "balloon-air",
+      "group": "Travel & Places",
+      "tags": [
+        "balloon",
+        "air"
+      ],
+      "file": "assets/icons/balloon-air.svg",
+      "dark": "assets/dark/balloon-air.svg"
+    },
+    {
+      "id": 77,
+      "slug": "bridge-crossing",
+      "group": "Travel & Places",
+      "tags": [
+        "bridge",
+        "crossing"
+      ],
+      "file": "assets/icons/bridge-crossing.svg",
+      "dark": "assets/dark/bridge-crossing.svg"
+    },
+    {
+      "id": 78,
+      "slug": "umbrella-shelter",
+      "group": "Travel & Places",
+      "tags": [
+        "umbrella",
+        "shelter"
+      ],
+      "file": "assets/icons/umbrella-shelter.svg",
+      "dark": "assets/dark/umbrella-shelter.svg"
+    },
+    {
+      "id": 79,
+      "slug": "road-journey",
+      "group": "Travel & Places",
+      "tags": [
+        "road",
+        "journey"
+      ],
+      "file": "assets/icons/road-journey.svg",
+      "dark": "assets/dark/road-journey.svg"
+    },
+    {
+      "id": 80,
+      "slug": "lighthouse-guide",
+      "group": "Travel & Places",
+      "tags": [
+        "lighthouse",
+        "guide"
+      ],
+      "file": "assets/icons/lighthouse-guide.svg",
+      "dark": "assets/dark/lighthouse-guide.svg"
+    },
+    {
+      "id": 81,
+      "slug": "apple-fresh",
+      "group": "Food & Drink",
+      "tags": [
+        "apple",
+        "fresh"
+      ],
+      "file": "assets/icons/apple-fresh.svg",
+      "dark": "assets/dark/apple-fresh.svg"
+    },
+    {
+      "id": 82,
+      "slug": "cherries-pair",
+      "group": "Food & Drink",
+      "tags": [
+        "cherries",
+        "pair"
+      ],
+      "file": "assets/icons/cherries-pair.svg",
+      "dark": "assets/dark/cherries-pair.svg"
+    },
+    {
+      "id": 83,
+      "slug": "carrot-harvest",
+      "group": "Food & Drink",
+      "tags": [
+        "carrot",
+        "harvest"
+      ],
+      "file": "assets/icons/carrot-harvest.svg",
+      "dark": "assets/dark/carrot-harvest.svg"
+    },
+    {
+      "id": 84,
+      "slug": "bread-bakery",
+      "group": "Food & Drink",
+      "tags": [
+        "bread",
+        "bakery"
+      ],
+      "file": "assets/icons/bread-bakery.svg",
+      "dark": "assets/dark/bread-bakery.svg"
+    },
+    {
+      "id": 85,
+      "slug": "cake-birthday",
+      "group": "Food & Drink",
+      "tags": [
+        "cake",
+        "birthday"
+      ],
+      "file": "assets/icons/cake-birthday.svg",
+      "dark": "assets/dark/cake-birthday.svg"
+    },
+    {
+      "id": 86,
+      "slug": "cone-gelato",
+      "group": "Food & Drink",
+      "tags": [
+        "cone",
+        "gelato"
+      ],
+      "file": "assets/icons/cone-gelato.svg",
+      "dark": "assets/dark/cone-gelato.svg"
+    },
+    {
+      "id": 87,
+      "slug": "bowl-nourish",
+      "group": "Food & Drink",
+      "tags": [
+        "bowl",
+        "nourish"
+      ],
+      "file": "assets/icons/bowl-nourish.svg",
+      "dark": "assets/dark/bowl-nourish.svg"
+    },
+    {
+      "id": 88,
+      "slug": "tea-infusion",
+      "group": "Food & Drink",
+      "tags": [
+        "tea",
+        "infusion"
+      ],
+      "file": "assets/icons/tea-infusion.svg",
+      "dark": "assets/dark/tea-infusion.svg"
+    },
+    {
+      "id": 89,
+      "slug": "fork-dining",
+      "group": "Food & Drink",
+      "tags": [
+        "fork",
+        "dining"
+      ],
+      "file": "assets/icons/fork-dining.svg",
+      "dark": "assets/dark/fork-dining.svg"
+    },
+    {
+      "id": 90,
+      "slug": "bottle-refill",
+      "group": "Food & Drink",
+      "tags": [
+        "bottle",
+        "refill"
+      ],
+      "file": "assets/icons/bottle-refill.svg",
+      "dark": "assets/dark/bottle-refill.svg"
+    },
+    {
+      "id": 91,
+      "slug": "mail-contact",
+      "group": "Everyday Services",
+      "tags": [
+        "mail",
+        "contact"
+      ],
+      "file": "assets/icons/mail-contact.svg",
+      "dark": "assets/dark/mail-contact.svg"
+    },
+    {
+      "id": 92,
+      "slug": "bag-shopping",
+      "group": "Everyday Services",
+      "tags": [
+        "bag",
+        "shopping"
+      ],
+      "file": "assets/icons/bag-shopping.svg",
+      "dark": "assets/dark/bag-shopping.svg"
+    },
+    {
+      "id": 93,
+      "slug": "calendar-date",
+      "group": "Everyday Services",
+      "tags": [
+        "calendar",
+        "date"
+      ],
+      "file": "assets/icons/calendar-date.svg",
+      "dark": "assets/dark/calendar-date.svg"
+    },
+    {
+      "id": 94,
+      "slug": "parcel-delivery",
+      "group": "Everyday Services",
+      "tags": [
+        "parcel",
+        "delivery"
+      ],
+      "file": "assets/icons/parcel-delivery.svg",
+      "dark": "assets/dark/parcel-delivery.svg"
+    },
+    {
+      "id": 95,
+      "slug": "wallet-payment",
+      "group": "Everyday Services",
+      "tags": [
+        "wallet",
+        "payment"
+      ],
+      "file": "assets/icons/wallet-payment.svg",
+      "dark": "assets/dark/wallet-payment.svg"
+    },
+    {
+      "id": 96,
+      "slug": "hourglass-time",
+      "group": "Everyday Services",
+      "tags": [
+        "hourglass",
+        "time"
+      ],
+      "file": "assets/icons/hourglass-time.svg",
+      "dark": "assets/dark/hourglass-time.svg"
+    },
+    {
+      "id": 97,
+      "slug": "tag-offer",
+      "group": "Everyday Services",
+      "tags": [
+        "tag",
+        "offer"
+      ],
+      "file": "assets/icons/tag-offer.svg",
+      "dark": "assets/dark/tag-offer.svg"
+    },
+    {
+      "id": 98,
+      "slug": "lamp-reading",
+      "group": "Everyday Services",
+      "tags": [
+        "lamp",
+        "reading"
+      ],
+      "file": "assets/icons/lamp-reading.svg",
+      "dark": "assets/dark/lamp-reading.svg"
+    },
+    {
+      "id": 99,
+      "slug": "shirt-apparel",
+      "group": "Everyday Services",
+      "tags": [
+        "shirt",
+        "apparel"
+      ],
+      "file": "assets/icons/shirt-apparel.svg",
+      "dark": "assets/dark/shirt-apparel.svg"
+    },
+    {
+      "id": 100,
+      "slug": "sofa-comfort",
+      "group": "Everyday Services",
+      "tags": [
+        "sofa",
+        "comfort"
+      ],
+      "file": "assets/icons/sofa-comfort.svg",
+      "dark": "assets/dark/sofa-comfort.svg"
+    }
+  ]
+}

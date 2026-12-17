@@ -15,6 +15,16 @@ Original icon and 2.5D illustration collections proved inside cohesive brand wor
 
 ## Collections
 
+### 03 · Oil Pastel Icons · v1.1.0
+
+100 hand-drawn-style designs, each in a light-surface and a dark-surface version (**200 SVG files**). The paper tooth and wax marks are vector paths on a `48×48` grid, not bitmap textures. The matching Style Skill includes eight paired examples, a Python compiler, and an SVG auditor.
+
+<table>
+  <tr><td align="center" width="84"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/oil-pastel-icons/assets/dark/camera-visual.svg"/><img src="skills/oil-pastel-icons/assets/icons/camera-visual.svg" width="44" height="44" alt="camera visual"/></picture><br/><sub><code>camera-visual</code></sub></td><td align="center" width="84"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/oil-pastel-icons/assets/dark/compass-explore.svg"/><img src="skills/oil-pastel-icons/assets/icons/compass-explore.svg" width="44" height="44" alt="compass explore"/></picture><br/><sub><code>compass-explore</code></sub></td><td align="center" width="84"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/oil-pastel-icons/assets/dark/acorn-seed.svg"/><img src="skills/oil-pastel-icons/assets/icons/acorn-seed.svg" width="44" height="44" alt="acorn seed"/></picture><br/><sub><code>acorn-seed</code></sub></td><td align="center" width="84"><picture><source media="(prefers-color-scheme: dark)" srcset="skills/oil-pastel-icons/assets/dark/bicycle-ride.svg"/><img src="skills/oil-pastel-icons/assets/icons/bicycle-ride.svg" width="44" height="44" alt="bicycle ride"/></picture><br/><sub><code>bicycle-ride</code></sub></td></tr>
+</table>
+
+[Browse the collection](https://intobrand.design/icons/oil-pastel) · [Find all 100 pairs in the manifest](skills/oil-pastel-icons/assets/manifest.json) · [Use the files or extend the style](skills/oil-pastel-icons/README.md)
+
 ### 01 · Prism Cut Icons
 
 100 paired light and dark SVG icons (**200 pure-vector files**) engineered on a `48×48` optical keyline grid with sharp `3.6px` architectural strokes (`butt` / `miter`) and translucent emerald wash planes. Crisp from `24px` to `64px` on both light and dark surfaces.
@@ -45,6 +55,9 @@ Give your coding or design agent the matching style skill so it can draw **icon 
 ### Option 1 · Skills CLI (Claude Code, Cursor, Codex, Antigravity)
 
 ```bash
+# Oil Pastel Icons (v1.1.0; 100 paired 48x48 SVGs)
+npx skills add intobrand/intobrand --skill oil-pastel-icons
+
 # Prism Cut Icons (100 paired 48x48 SVGs)
 npx skills add intobrand/intobrand --skill prism-cut-icons
 
@@ -65,7 +78,11 @@ git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R 
 ### Verify Generated SVGs
 
 ```bash
-# Icons (48x48, 3.6px sharp geometric)
+# Oil Pastel Icons (audit both surface variants)
+python3 skills/oil-pastel-icons/scripts/icon_audit.py skills/oil-pastel-icons/assets/icons --mode expressive --safe-inset 4 --strict
+python3 skills/oil-pastel-icons/scripts/icon_audit.py skills/oil-pastel-icons/assets/dark --mode expressive --safe-inset 4 --strict
+
+# Prism Cut Icons (48x48, 3.6px sharp geometric)
 python3 skills/prism-cut-icons/scripts/icon_audit.py path/to/generated/ --mode expressive --safe-inset 4 --strict
 
 # Illustrations (240x240, pure-vector 2.5D isometric)
@@ -81,6 +98,7 @@ intobrand/
 ├── LICENSE.txt                                    # intobrand Free Commercial License v1.0
 ├── README.md
 └── skills/
+    ├── oil-pastel-icons/                          # 100 paired designs (200 SVGs), examples, compiler, and auditor
     ├── prism-cut-icons/                           # 100 paired SVGs (200 files) + SKILL.md + icon_audit.py
     └── prism-glass-illustrations/                 # 30 paired 2.5D SVGs (60 files) + SKILL.md + illustration_audit.py
 ```
@@ -124,3 +142,5 @@ Released under the **[intobrand Free Commercial License v1.0](LICENSE.txt)**:
 
 - **Allowed**: Unlimited personal, commercial, and client projects (websites, apps, presentations, campaigns); recoloring, resizing, and modifying SVGs; generating new matching icons and illustrations with the bundled Style Skills. No attribution required.
 - **Not Allowed**: Reselling, sublicensing, or redistributing any icon or illustration set (or substantial parts of it) as a standalone asset pack, stock library, template marketplace bundle, or competing design-asset repository.
+
+For Oil Pastel Icons, the [collection license](skills/oil-pastel-icons/LICENSE.txt) also covers the bundled Style Skill. The Side B, Earlybird, and Outpost showcase banners and their editable layouts are display-only, not part of the download or the license grant.

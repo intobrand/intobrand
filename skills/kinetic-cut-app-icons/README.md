@@ -2,11 +2,11 @@
 
 A logo-grade, modular layered App Icon system built on `10°` forward-slanted kinetic geometry, sculptural `17 u` expanded ribbons, Framed-Core brand-mark archetypes (`Orbital Cradle`, `Diagonal Portal Brackets`, and `Fractured Architectural Shell`), and strict zero-sliver vector craft—paired with seven single-layer iOS Standard Squircle bases (`Black` default, `Ceramic White`, plus `Red`, `Yellow`, `Blue`, `Green`, and `Prism` (dark obsidian with translucent iridescent rainbow inner rim and matching rainbow icon ink)).
 
-Version `1.2.0` includes **30 original logo-grade designs** (`60` transparent foreground SVGs in dark/light polarity, `30/30` passing `kinetic_audit.py --strict`), **7 interchangeable `256 × 256` full-bleed iOS Standard bases**, **65 pre-composed square App Icons** (`30 Black` + `30 White` + `5` color showcase demos on `nova-orbit`), plus both the layer composer (`scripts/compose_app_icon.py`) and automated geometric craft auditor (`scripts/kinetic_audit.py`).
+Version `1.3.0` includes **50 original logo-grade designs** (`100` transparent foreground SVGs in dark/light polarity, `50/50` passing `kinetic_audit.py --strict`), **7 interchangeable `256 × 256` full-bleed iOS Standard bases**, **125 pre-composed square App Icons** (`50 Black` + `50 White` + `20 Prism` expansion icons + `5` color showcase demos on `nova-orbit`), plus both the layer composer (`scripts/compose_app_icon.py`) and automated geometric craft auditor (`scripts/kinetic_audit.py`).
 
 ## Quick Start
 
-Open [the index](assets/manifest.json) to browse all 30 icons:
+Open [the index](assets/manifest.json) to browse all 50 icons:
 - **Ready-to-use Black & White App Icons**: `assets/icons/<slug>--black.svg` and `assets/icons/<slug>--white.svg`
 - **Transparent Foregrounds**: `assets/logos/<slug>.svg` (`#121216` dark ink for `white`, `yellow`, `green` bases) and `assets/logos/<slug>-reverse.svg` (`#F6F6F3` light ink for `black`, `red`, `blue`, `prism` bases)
 - **Interchangeable iOS Bases**: `assets/bases/{black,white,red,yellow,blue,green,prism}.svg`
@@ -23,7 +23,7 @@ python3 scripts/compose_app_icon.py assets/logos/spark-terminal-reverse.svg --ba
 ## Extending the Collection
 
 Load [the skill](SKILL.md) in a compatible AI design assistant and prompt:
-> "Design icon #31 in Kinetic Cut App Icons style for a podcast transcription app (`voice-note`) using the Orbital Cradle or Diagonal Portal Brackets archetype. Deliver transparent dark and light `256 × 256` SVGs passing `scripts/kinetic_audit.py --strict --overlaps`, plus composed `black` and `white` square icons verified at `4x` macro zoom and `64 px / 32 px / 16 px`."
+> "Design icon #51 in Kinetic Cut App Icons style for a podcast transcription app (`voice-note`) using the Orbital Cradle or Diagonal Portal Brackets archetype. Deliver transparent dark and light `256 × 256` SVGs passing `scripts/kinetic_audit.py --strict --overlaps`, plus composed `black` and `white` square icons verified at `4x` macro zoom and `64 px / 32 px / 16 px`."
 
 Requires an assistant capable of authoring clean closed-path SVG geometry; manual assembly in Figma aligns foreground and base at `(0, 0)` on a `256 × 256` frame clipped to the iOS Standard Squircle (`R = 57.3 px`, corner smoothing `60%`).
 

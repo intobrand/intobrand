@@ -1,8 +1,8 @@
 ---
 name: kinetic-cut-app-icons
-description: Design original logo-grade layered App Icons using the Kinetic Cut system of 10-degree forward italic slant, uniform 17-unit expanded ribbons, framed-core emblem archetypes, and strict zero-sliver geometry across iOS Standard Squircle bases. Use the included 30-icon SVG collection, composer, and automated geometric auditor to guarantee modern brand-mark presence and crisp craft at every scale.
+description: Design original logo-grade layered App Icons using the Kinetic Cut system of 10-degree forward italic slant, uniform 17-unit expanded ribbons, framed-core emblem archetypes, and strict zero-sliver geometry across iOS Standard Squircle bases. Use the included 50-icon SVG collection, composer, and automated geometric auditor to guarantee modern brand-mark presence and crisp craft at every scale.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Kinetic Cut App Icons
@@ -29,7 +29,7 @@ Default every new concept into one of these three proven Kinetic Cut brand-mark 
 
 ## Construction & Four Craft Laws
 
-1. Sketch two distinct monochrome silhouettes at equal optical height against the 30-icon collection. Pick a genuinely new skeleton, internal rhythm, and focal anchor. Reject rotated, mirrored, or recolored copies of an existing icon.
+1. Sketch two distinct monochrome silhouettes at equal optical height against the 50-icon collection. Pick a genuinely new skeleton, internal rhythm, and focal anchor. Reject rotated, mirrored, or recolored copies of an existing icon.
 2. Work on the `256 × 256` coordinate grid centered at `(128, 128)`. Place the unsheared optical core inside `54..202` (`148 × 148`); after applying the `10°` forward slant, diagonal corners may extend up to `~42..214` while leaving generous margin inside the iOS Standard Squircle (`R = 57.3 px`, smoothing `60%`).
 3. Apply the two core invariants consistently:
    - **Invariant 1 · Forward Kinetic Slant (`8°–11°`, default `10°`)**: Bake the forward italic shear directly into centerline coordinates around `cy = 128` (`x' = x - (y - 128) * tan(10°)`) **before** expanding strokes perpendicularly. Never rely on unflattened SVG `transform` attributes.

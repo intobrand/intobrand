@@ -2,11 +2,12 @@
 
 **Design assets that stay on brand.**
 
-Original icon and 2.5D illustration collections proved inside cohesive brand worlds, shipped with paired light/dark pure-vector files and the matching AI style skills behind them—so what you make next still belongs.
+Original icon, app icon, and 2.5D illustration collections proved inside cohesive brand worlds, shipped with paired pure-vector files and the matching AI style skills behind them—so what you make next still belongs.
 
 - **Website**: [intobrand.design](https://intobrand.design)
 - **Icon Sets**: [intobrand.design/icons](https://intobrand.design/icons)
 - **Illustration Sets**: [intobrand.design/illustrations](https://intobrand.design/illustrations)
+- **App Icon Sets**: [intobrand.design/app-icons](https://intobrand.design/app-icons)
 - **Documentation**: [intobrand.design/docs](https://intobrand.design/docs)
 - **X**: [@intobrandHQ](https://x.com/intobrandHQ)
 - **Contact**: [hello@intobrand.design](mailto:hello@intobrand.design)
@@ -14,6 +15,16 @@ Original icon and 2.5D illustration collections proved inside cohesive brand wor
 ---
 
 ## Collections
+
+### 04 · Kinetic Cut App Icons · v1.2.0
+
+30 logo-grade modular App Icons (**60 dark/light foreground SVGs** + **7 interchangeable single-layer iOS Standard Squircle bases** including Obsidian Black, Ceramic White, Prism Iridescent, Red, Yellow, Blue, and Green + **65 pre-composed icons**). Engineered on a `256×256` grid with a baked `10°` forward kinetic slant, `17 u` sculptural ribbons, and strict zero-sliver vector laws—paired with `compose_app_icon.py` and `kinetic_audit.py`.
+
+<table>
+  <tr><td align="center" width="96"><img src="skills/kinetic-cut-app-icons/assets/icons/nova-orbit--prism.svg" width="60" height="60" alt="nova-orbit prism"/><br/><sub><code>nova-orbit</code></sub></td><td align="center" width="96"><img src="skills/kinetic-cut-app-icons/assets/icons/spark-terminal--black.svg" width="60" height="60" alt="spark-terminal black"/><br/><sub><code>spark-terminal</code></sub></td><td align="center" width="96"><img src="skills/kinetic-cut-app-icons/assets/icons/surge-frame--white.svg" width="60" height="60" alt="surge-frame white"/><br/><sub><code>surge-frame</code></sub></td><td align="center" width="96"><img src="skills/kinetic-cut-app-icons/assets/icons/nova-orbit--blue.svg" width="60" height="60" alt="nova-orbit blue"/><br/><sub><code>blue base</code></sub></td></tr>
+</table>
+
+> Preview all 30 app icons across all 7 iOS bases interactively at **[intobrand.design/app-icons/kinetic-cut](https://intobrand.design/app-icons/kinetic-cut)** or inspect the full skill package in [`skills/kinetic-cut-app-icons/`](skills/kinetic-cut-app-icons/).
 
 ### 03 · Oil Pastel Icons · v1.1.0
 
@@ -55,6 +66,9 @@ Give your coding or design agent the matching style skill so it can draw **icon 
 ### Option 1 · Skills CLI (Claude Code, Cursor, Codex, Antigravity)
 
 ```bash
+# Kinetic Cut App Icons (v1.2.0; 30 modular 256x256 app icons + 7 iOS bases)
+npx skills add intobrand/intobrand --skill kinetic-cut-app-icons
+
 # Oil Pastel Icons (v1.1.0; 100 paired 48x48 SVGs)
 npx skills add intobrand/intobrand --skill oil-pastel-icons
 
@@ -78,6 +92,10 @@ git clone --depth 1 https://github.com/intobrand/intobrand.git /tmp/ib && cp -R 
 ### Verify Generated SVGs
 
 ```bash
+# Kinetic Cut App Icons (256x256, zero-sliver geometric audit + base composer)
+python3 skills/kinetic-cut-app-icons/scripts/kinetic_audit.py skills/kinetic-cut-app-icons/assets/logos/ --strict
+python3 skills/kinetic-cut-app-icons/scripts/compose_app_icon.py skills/kinetic-cut-app-icons/assets/logos/nova-orbit-reverse.svg --base prism -o /tmp/nova-orbit--prism.svg
+
 # Oil Pastel Icons (audit both surface variants)
 python3 skills/oil-pastel-icons/scripts/icon_audit.py skills/oil-pastel-icons/assets/icons --mode expressive --safe-inset 4 --strict
 python3 skills/oil-pastel-icons/scripts/icon_audit.py skills/oil-pastel-icons/assets/dark --mode expressive --safe-inset 4 --strict
@@ -98,6 +116,7 @@ intobrand/
 ├── LICENSE.txt                                    # intobrand Free Commercial License v1.0
 ├── README.md
 └── skills/
+    ├── kinetic-cut-app-icons/                     # 30 modular app icons (60 foregrounds, 7 iOS bases, 65 composed) + SKILL.md + composer & auditor
     ├── oil-pastel-icons/                          # 100 paired designs (200 SVGs), examples, compiler, and auditor
     ├── prism-cut-icons/                           # 100 paired SVGs (200 files) + SKILL.md + icon_audit.py
     └── prism-glass-illustrations/                 # 30 paired 2.5D SVGs (60 files) + SKILL.md + illustration_audit.py
@@ -126,6 +145,18 @@ intobrand/
 | **Security & Access** | 4 | `escrow-vault`, `multi-entity-access`, `fraud-shield`, `zero-trust-gate` |
 | **Workspace & Collab** | 4 | `smart-filter`, `workspace-ready`, `roadmap-timeline`, `version-history` |
 | **Cloud & Infra** | 2 | `cloud-migration`, `uptime-monitor` |
+
+---
+
+## Full 30-App-Icon Index (`kinetic-cut-app-icons`)
+
+| Category | Count | Slugs |
+| :--- | :---: | :--- |
+| **AI & Core** | 6 | `nova-orbit`, `surge-frame`, `spark-terminal`, `neural-prism`, `radar-pulse`, `orbit-sync` |
+| **Communication** | 6 | `pulse-chat`, `portal-send`, `beacon-horn`, `meridian-globe`, `inbox-drop`, `signal-wave` |
+| **Creative & Media** | 6 | `deck-layers`, `focus-lens`, `play-cut`, `note-slash`, `grid-matrix`, `audio-bars` |
+| **Security & ID** | 6 | `shield-cut`, `vault-lock`, `key-token`, `id-badge`, `compass-cut`, `eye-scan` |
+| **Productivity & Ops** | 6 | `card-swipe`, `chart-surge`, `cloud-uplink`, `clock-tempo`, `tag-drop`, `gear-drive` |
 
 ---
 

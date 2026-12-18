@@ -3,10 +3,10 @@ Copyright (c) 2026 intobrand (https://intobrand.design)
 
 1. GRANT OF RIGHTS
 intobrand grants you a free, worldwide, non-exclusive, perpetual license to use,
-recolor, resize, and modify Prism Cut Icons, Prism Glass Illustrations, and their
-bundled AI Style Skills in unlimited personal, commercial, and client projects
-(including websites, apps, presentations, and marketing campaigns). Attribution
-is appreciated but not required.
+recolor, resize, and modify Prism Cut Icons, Prism Glass Illustrations,
+Kinetic Cut App Icons, and their bundled AI Style Skills in unlimited personal,
+commercial, and client projects (including websites, apps, presentations, and
+marketing campaigns). Attribution is appreciated but not required.
 
 2. RESTRICTIONS
 You may NOT resell, sublicense, or redistribute the icon or illustration files
